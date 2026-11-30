@@ -29,4 +29,11 @@ All times are UK.
 **Note on the 18:12 sell trigger:** the 4H trend was up, so under the trend rule that 1m failed-break sell was **not a valid trade**. The zone was a target for longs or a place to manage a trade, not an entry.
 
 ## 30 Nov 2026
-Zones drawn at 07:38 (`zone_plan_2026-11-30.md`). Outcomes are pending.
+Zones drawn at 07:38 (`zone_plan_2026-11-30.md`). Checked at 12:01.
+
+| Zone | First touch | Result | Class |
+|---|---|---|---|
+| Secondary sell 3666.2–3667.2 (27 Nov Asia high, known since 27 Nov 07:00) | 07:15 (high 3666.7, before the drawing, but the level was known) | Fell to 3647.1 at 08:30 (19.1 points); no 15m close above 3667.2. Second approach at 11:01 peaked at 3665.8, 0.4 below the zone, then fell to 3649.7 by 12:01 | pause (missed a reaction by 0.9) |
+| Secondary buy 3652.4–3657.5 | 07:30 | Best move 4.6 points (3662.1 at 08:00); 15m close 3651.8 at 09:45 below the zone | fail |
+| Secondary buy 3648.1–3651.3 | 08:30 (low 3647.1, a sweep; 15m close back above at 3652.5) | High 3665.8 at 11:01 (14.5 points); being retested at 12:00 | pause; open |
+| Other zones | not touched by 12:01 | — | — |
