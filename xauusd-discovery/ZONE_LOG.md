@@ -37,3 +37,15 @@ Zones drawn at 07:38 (`zone_plan_2026-11-30.md`). Checked at 12:01.
 | Secondary buy 3652.4–3657.5 | 07:30 | Best move 4.6 points (3662.1 at 08:00); 15m close 3651.8 at 09:45 below the zone | fail |
 | Secondary buy 3648.1–3651.3 | 08:30 (low 3647.1, a sweep; 15m close back above at 3652.5) | High 3665.8 at 11:01 (14.5 points); being retested at 12:00 | pause; open |
 | Other zones | not touched by 12:01 | — | — |
+
+**New York session (12:00–21:00):** see `ny_review_2026-11-30.md`.
+
+| Zone | Touch | Result | Class |
+|---|---|---|---|
+| Secondary buy 3648.1–3651.3 | 12:00 | 15m close 3644.5 below the zone | fail |
+| Secondary buy 3643.8–3647.0 | 12:00 | Sweep to 3641.9, reclaim at 12:15, then stop hit at 13:15 | fail (−1R if traded) |
+| Primary buy 3634.1–3641.6 | 12:00 | Rose 12.7 points; invalidated by the 13:30 close at 3630.5 | pause, then fail |
+| Secondary buy 3628.0–3631.0 | 13:30 | 13:45 close 3627.0 below the zone | fail |
+| Primary buy 3616.1–3627.5 | 13:45 | 14:00 close 3614.8 (written rule: invalid); sweep to 3608.6; reclaim at 14:30; high 3661.1 | rule conflict (+2R under the backtested rule) |
+| Primary buy 3604.2–3614.5 | 14:00 | Low 3608.6 inside the zone; rose 46 points | **missed** (outside the ±45 window) |
+| Secondary sell 3662.3–3667.2 (14:45 cut) | none | 15:01 high 3661.1, 1.2 below, then fell 23.7 points | near-miss |
