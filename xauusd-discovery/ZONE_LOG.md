@@ -21,7 +21,7 @@ All times are UK.
 | Reset 05:40 | S2 sell 3672.3–3681.3 | 05:40 | 08:15 | Spike to 3685.4, low 3655.6 by 13:00 (+2R, London, 15m resolution) | reaction |
 | Reset 05:40 | B1 buy 3621.2–3626.9 | 05:40 | 14:30 | Sweep to 3616.1 at 15:54; reclaim buy +2R; high 3655.9 | reaction |
 | Reset 05:40 | B2 buy 3600.0–3612.2 | 05:40 | not touched (low 3616.1) | — | untouched |
-| 15:10 review | S3 sell 3638.5–3645.9 | 15:10 | 17:15 | High 3640.5, low 3628.6 (7.4 points), broken 17:45 | fail |
+| 15:10 review | S3 sell 3638.5–3645.9 | 15:10 | 17:15 | High 3640.5, then low 3628.9 at 17:46 (9.6 points from the near edge); broken by the 17:45 15m close at 3648.2 | pause |
 | Rule replay at 17:45 | Primary sell 3643.8–3651.3 | 17:45 (sources from 07:00–14:00) | 17:45 | Swept to 3655.9, best move 5.9 points from the near edge, then gapped above on 30 Nov | fail |
 | Rule replay at 17:45 | **Secondary sell 3652.4–3655.4** (27 Nov London low 3652.9; 15m flip of the 08:15 base, flipped 13:30) | 13:30 | 18:06 (high 3655.9, +0.5 above) | Low 3637.9 by 18:35, 14.5 points; broken on the 30 Nov open | **missed (not drawn); pause** |
 | Rule replay at 17:45 | Secondary sell 3634.1–3637.1 (1H swing high, 23 Nov) | 17:45 | 17:45 | 15m close 3648.2 straight through | fail |
