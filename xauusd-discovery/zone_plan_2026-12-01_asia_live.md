@@ -30,3 +30,29 @@
 - **Little room for the near buy:** zone 1's top (3637.1) is only 1.7 points below sell zone 1. If an entry fills near 3628 with a deep stop, the trade may have less than 1R to 3638.8, so skip it in that case.
 - **Zone 2 is 14–24 points down,** a distance reached by 07:00 on 7–27 of 69 days.
 - **Release times for today were not verified.**
+
+## Revision at 04:37: tighter zones plus secondary zones (replaces the table above)
+
+**How the tighter zones were built:**
+- Each primary zone was cut down to the 4-point band with the highest combined source weight.
+- The sources left outside that core became secondary zones, each at most 4 points tall.
+- Only zones from about 3600 to 3667 were kept.
+
+| Rank / side | Range | Sources |
+|---|---|---|
+| Secondary sell (brown) | 3666.2–3667.2 | 30 Nov London high |
+| Primary sell (red) | 3660.6–3664.6 | 1H swing highs 3661.1 and 3665.8; 30 Nov New York high; 15m bases |
+| Secondary sell (brown) | 3652.2–3653.8 | 15m flip |
+| Secondary sell (brown) | 3649.5–3650.5 | Round 3650 |
+| Primary sell (red) | 3642.7–3646.7 | 1H base; 1H swing high 3646.8; 30 Nov Asia and London lows; 15m base |
+| Secondary sell (brown) | 3638.8–3641.4 | 15m base |
+| Primary buy (green) | 3632.1–3636.1 | Broken 1H high 3636.1 (the BOS level), now support; 1H swing highs; 15m flip. Void if a 15m close is below 3625.6 |
+| Secondary buy (blue) | 3628.0–3631.0 | 1H swing high (23 Nov) |
+| Secondary buy (blue) | 3619.8–3622.8 | 1H swing low (23 Nov) |
+| Secondary buy (blue) | 3616.1–3619.1 | 1H swing low 3616.1 |
+| Primary buy (green) | 3608.6–3612.6 | 1H swing lows 3608.6 and 3611.5; 15m base. Void if a 15m close is below 3602.1 |
+| Primary buy (green) | 3604.2–3608.2 | 4H swing high 3607.2; 1H swing high and low; 30 Nov New York low. Void if a 15m close is below 3597.7 |
+| Secondary buy (blue) | 3600.5–3603.5 | 1H swing low |
+| Secondary buy (blue) | 3599.5–3600.5 | Round 3600 |
+
+**Caveat:** the tighter zones were **not backtested at 4-point width.** The earlier tests used the merged widths, and narrower zones are more likely to be missed by a point or two.
