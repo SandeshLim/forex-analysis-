@@ -49,3 +49,24 @@ Zones drawn at 07:38 (`zone_plan_2026-11-30.md`). Checked at 12:01.
 | Primary buy 3616.1–3627.5 | 13:45 | 14:00 close 3614.8 (written rule: invalid); sweep to 3608.6; reclaim at 14:30; high 3661.1 | rule conflict (+2R under the backtested rule) |
 | Primary buy 3604.2–3614.5 | 14:00 | Low 3608.6 inside the zone; rose 46 points | **missed** (outside the ±45 window) |
 | Secondary sell 3662.3–3667.2 (14:45 cut) | none | 15:01 high 3661.1, 1.2 below, then fell 23.7 points | near-miss |
+
+## 1 Dec 2026, New York (12:00–21:00 UK) recap
+No New York zones were drawn; the live Asia zones expired at 07:00.
+
+**Session:** open 3659.3, high 3677.6 (12:30), low 3596.0 (18:00), close 3609.9. Range 81.6.
+
+**Key sequence:**
+- **12:30:** swept the London high (3670.3) to 3677.6, inside the old 3672–3681 resistance. The 15m candle closed at 3665.3.
+- **13:00–14:30:** stair-step down to 3626.9.
+- **14:45:** spiked to 3654.1.
+- **15:00:** fell 34 points (close 3621.3). This was the highest tick count of the day: 27,985.
+- **15:15–18:00:** fell to 3596.0, which was above the Asia low of 3587.4.
+- **After 18:00:** recovered to 3620.2 by 20:30, then dropped to 3608.9.
+
+**Trend under our rules:** the 4H and 1H both still read "up" through the whole session. The 1H flipped down at 00:00 on 2 Dec; the 4H BOS down came at 02:00 on 2 Dec, below 3587.4.
+
+**Hypothetical application of the 4H zone 3604.2–3608.2:**
+- First touch at 15:15.
+- Swept to 3597.3.
+- The 16:30 15m candle closed back above at 3608.4: that was the trigger.
+- Stop 3596.8; the 18:00 low of 3596.0 hit it. **−1R.**
