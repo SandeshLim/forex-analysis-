@@ -25,3 +25,10 @@ Each label shows, in this order:
 8. Invalidation
 
 Full details for each zone go in that day's zone plan file. Ranking rules are in `ZONE_METHOD.md`.
+
+## Session hours (user's definition, confirmed 5 Dec 2026, UK time)
+- London: 08:00–12:00.
+- New York: 13:00–17:00.
+- 12:00–13:00 belongs to **neither** session.
+
+Earlier studies used London 07–12 and New York 12–21, so they should be re-run with these hours.
