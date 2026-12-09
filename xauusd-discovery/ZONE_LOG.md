@@ -70,3 +70,12 @@ No New York zones were drawn; the live Asia zones expired at 07:00.
 - Swept to 3597.3.
 - The 16:30 15m candle closed back above at 3608.4: that was the trigger.
 - Stop 3596.8; the 18:00 low of 3596.0 hit it. **−1R.**
+
+## 9 Dec 2026 morning (zones drawn 05:34)
+
+| Zone | Touch | Result | Class |
+|---|---|---|---|
+| Green 3749.5–3753.5 | 07:00 (low 3750.0) | Rose 38.6 points to 3788.6 | reaction (target zone; no buy allowed, trend down) |
+| Red 3771.6–3775.6 | 07:45 | Void at the 09:00 close (3782.8) | fail |
+| Red 3778.6–3782.6 | 09:00 sweep to 3783.8 | 09:15 trigger at 3777.9; stopped at 10:00 (the 09:45 high missed the stop by 0.1) | −1R |
+| Red 3788.6–3792.6 | 10:00 (high 3788.6, at the edge) | Fell 19.2 points; no trigger | pause, missed (near-miss pattern) |
