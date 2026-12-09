@@ -79,3 +79,5 @@ No New York zones were drawn; the live Asia zones expired at 07:00.
 | Red 3771.6–3775.6 | 07:45 | Void at the 09:00 close (3782.8) | fail |
 | Red 3778.6–3782.6 | 09:00 sweep to 3783.8 | 09:15 trigger at 3777.9; stopped at 10:00 (the 09:45 high missed the stop by 0.1) | −1R |
 | Red 3788.6–3792.6 | 10:00 (high 3788.6, at the edge) | Fell 19.2 points; no trigger | pause, missed (near-miss pattern) |
+| 9 Dec New York: red 3788.6–3792.6 | 14:30 (sweep to 3794.5, bullish close) | No trigger; broken at 15:00 (3807.6) | fail, no trade |
+| 9 Dec New York: red 3797.3–3801.3 | 15:00 | Broken | fail, no trade |
