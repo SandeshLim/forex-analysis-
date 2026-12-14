@@ -3,7 +3,10 @@
 - Feed: **VANTAGE:NAS100** (US 100 Cash CFD) on the user's NAS100 TradingView layout. Never mixed with the gold folder (`xauusd-discovery`) or the gold layout.
 - `ZONE_METHOD_NAS100.md`: how zones are generated. It is the gold method v2, with every point distance re-expressed as a share of NAS100's average daily range (ADR).
 - `CHART_CONVENTIONS_NAS100.md`: colours, labels and sessions.
-- `zone_plan_YYYY-MM-DD_*.md`: one file per marking.
+- `plans/zone_plan_YYYY-MM-DD_<session>.md`: one file per marking (zones and controls fixed at the cut).
+- `reviews/review_YYYY-MM-DD_<session>.md`: what happened after each session.
+- `ZONE_LOG.md`: one row per zone and control, filled after each session.
+- `live/LIVE_TEST_PLAN.md`: rules for the forward live test and when it can be judged.
 
 ## What carries over from the gold research, and what does not
 Nothing below has been tested on NAS100 yet. Treat it as a hypothesis until a NAS100 test is run.
