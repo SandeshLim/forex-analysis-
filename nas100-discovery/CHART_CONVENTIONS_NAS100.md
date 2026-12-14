@@ -1,0 +1,15 @@
+# NAS100 chart conventions (same as gold, separate layout)
+- Feed: VANTAGE:NAS100. Draw only on the NAS100 layout, never on the gold layout.
+- Never put "Claude" in any label.
+- **Colours:**
+  - Primary sell: red `rgba(220,38,38,0.22)` with border `0.8`.
+  - Primary buy: green `rgba(22,163,74,0.22)`.
+  - Secondary sell: brown `rgba(139,90,43,0.25)`.
+  - Secondary buy: blue `rgba(37,99,235,0.20)`.
+  - Grey is reserved for sessions.
+- **Labels** (dark text), in this order: rank and side, core boundaries, timeframes, source count, trend use, void level. Full details go in the zone plan file.
+- **Sessions (UK time):**
+  - Asia 00–07.
+  - London 08–12.
+  - New York 13–17. US cash open 14:30, or 13:30 in the clock-change mismatch weeks.
+  - 12:00–13:00 belongs to neither session.
