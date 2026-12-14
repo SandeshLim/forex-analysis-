@@ -26,3 +26,19 @@ All times are UK.
 | NY plan | Primary buy 26,178–26,208 | 11:30 | | | |
 | NY plan | Secondary buy 26,085–26,115 | 11:30 | | | |
 | NY plan | Secondary sell 26,678–26,707 and 26,711–26,740 | 11:30 | | | |
+
+## 15 Dec 2026 (New York session plan, cut Mon 14 Dec 21:15, ADR 740.6, so reaction ≥ 148 pts, pause 59–148, fail < 59)
+
+| Plan | Zone (core) | Known at | First touch | Result | Class |
+|---|---|---|---|---|---|
+| NY plan | P1 primary sell 26,324–26,354 | Mon 21:15 | | | |
+| NY plan | P2 primary sell 26,377–26,407 | Mon 21:15 | | | |
+| NY plan | P3 primary sell 26,176–26,205 | Mon 21:15 | | | |
+| NY plan | P4 primary sell 26,259–26,289 | Mon 21:15 | | | |
+| NY plan | S6 secondary sell 26,229–26,259 | Mon 21:15 | | | |
+| NY plan | S3 secondary sell 26,085–26,115 | Mon 21:15 | | | |
+| NY plan | S1 secondary buy 25,960–25,990 | Mon 21:15 | | | |
+| NY plan | S4 secondary buy 25,921–25,951 | Mon 21:15 | | | |
+| NY plan | S5 secondary buy 25,885–25,915 | Mon 21:15 | | | |
+| NY plan | S7 secondary buy 25,785–25,815 | Mon 21:15 | | | |
+| NY plan | S2 secondary buy 25,723–25,753 | Mon 21:15 | | | |
