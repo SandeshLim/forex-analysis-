@@ -81,3 +81,14 @@ No New York zones were drawn; the live Asia zones expired at 07:00.
 | Red 3788.6–3792.6 | 10:00 (high 3788.6, at the edge) | Fell 19.2 points; no trigger | pause, missed (near-miss pattern) |
 | 9 Dec New York: red 3788.6–3792.6 | 14:30 (sweep to 3794.5, bullish close) | No trigger; broken at 15:00 (3807.6) | fail, no trade |
 | 9 Dec New York: red 3797.3–3801.3 | 15:00 | Broken | fail, no trade |
+
+## 15 Dec 2026 (New York plan, cut 13:15; reviewed and replaced at 15:00)
+
+| Plan | Zone (core) | Known at | First touch | Result | Class |
+|---|---|---|---|---|---|
+| NY 13:15 | Primary sell 3716.2–3720.6 | 13:15 | not touched (high 3712.9 at 13:15) | — | untouched |
+| NY 13:15 | Primary sells 3736.5+, secondary sell 3728.8 | 13:15 | not touched | — | untouched |
+| NY 13:15 | Primary buy 3699.9–3704.4 | 13:15 | 13:30 | 15m close 3675.0 at 13:45, below the void level 3696.4 | fail |
+| NY 13:15 | Primary buy 3683.7–3688.2 | 13:15 | 13:45 | Same 13:45 close, below the void level 3680.2. Price reclaimed it by 14:45 | fail |
+| NY 13:15 | Primary buy 3673.3–3677.8 (counter-trend) | 13:15 | 13:45 | Low 3672.2 at 14:00 (1.1 below the zone, no 15m close beyond); high 3704.9 by 14:45, 27.1 from the near edge | reaction |
+| NY 13:15 | Secondary buy 3660.4–3664.8 | 13:15 | not touched | — | untouched |
