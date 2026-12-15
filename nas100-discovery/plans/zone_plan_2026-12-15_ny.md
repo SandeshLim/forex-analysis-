@@ -1,5 +1,7 @@
 # NAS100 zones for Tue 15 Dec 2026, New York session (13:00–17:00 UK)
 
+> **Superseded at 13:47 UK Tue 15 Dec** by `zone_plan_2026-12-15_ny_cut1345.md`. These zones were removed from the chart before New York traded and are kept in `archived_zones_2026-12-15_ny_cut2115.json`.
+
 - **Cut:** Mon 14 Dec, 21:15 UK. Only bars closed by then are used; the bar still forming on each timeframe was dropped.
 - **Feed and price:** VANTAGE:NAS100, price 26,052 at the cut.
 - **Volatility:** ADR (14 days, to Fri 11 Dec) = 740.6 points. ATR15 = 83.6, so the void buffer (0.6 × ATR15) is 50 points.

@@ -1,0 +1,207 @@
+{
+ "symbol": "VANTAGE:NAS100",
+ "plan": "plans/zone_plan_2026-12-15_ny.md",
+ "cut_uk": "2026-12-14 21:15",
+ "removed_from_chart_uk": "2026-12-15 13:47",
+ "note": "Rectangles removed from the chart at the start of the NY session and kept here so they can be redrawn exactly. Times are Unix seconds (UTC, equal to UK time in December).",
+ "zones": [
+  {
+   "rank": "P1",
+   "points": [
+    [
+     1797282900,
+     26353.9
+    ],
+    [
+     1797354000,
+     26324.3
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P1 Primary SELL 26324-26354 | 4H/1H/sess | 7 src, score 14 | trend SELL: sweep, 15m reclaim, 1m LH, SL +4 | void 15m close > 26439",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P2",
+   "points": [
+    [
+     1797282900,
+     26407.0
+    ],
+    [
+     1797354000,
+     26377.3
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P2 Primary SELL 26377-26407 | 4H/1H/15m | 5 src, score 11 | trend SELL: sweep, 15m reclaim, 1m LH, SL +4 | void 15m close > 26457",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P3",
+   "points": [
+    [
+     1797282900,
+     26205.4
+    ],
+    [
+     1797354000,
+     26175.8
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P3 Primary SELL 26176-26205 | 4H/1H/15m/round/sess | 6 src, score 9 | trend SELL: sweep, 15m reclaim, 1m LH, SL +4 | void 15m close > 26257",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P4",
+   "points": [
+    [
+     1797282900,
+     26288.7
+    ],
+    [
+     1797354000,
+     26259.1
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P4 Primary SELL 26259-26289 | 1H/sess | 4 src, score 6 | trend SELL: sweep, 15m reclaim, 1m LH, SL +4 | void 15m close > 26339",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "S1",
+   "points": [
+    [
+     1797282900,
+     25989.8
+    ],
+    [
+     1797354000,
+     25960.2
+    ]
+   ],
+   "fill": "rgba(37,99,235,0.2)",
+   "border": "rgba(37,99,235,0.8)",
+   "text": "S1 Secondary BUY 25960-25990 | 1H/sess | 2 src, score 3 | pause area only, no entry | void 15m close < 25912",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "S2",
+   "points": [
+    [
+     1797282900,
+     25752.6
+    ],
+    [
+     1797354000,
+     25723.0
+    ]
+   ],
+   "fill": "rgba(37,99,235,0.2)",
+   "border": "rgba(37,99,235,0.8)",
+   "text": "S2 Secondary BUY 25723-25753 | 1H/sess | 2 src, score 3 | pause area only, no entry | void 15m close < 25675",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "S3",
+   "points": [
+    [
+     1797282900,
+     26114.8
+    ],
+    [
+     1797354000,
+     26085.2
+    ]
+   ],
+   "fill": "rgba(139,90,43,0.25)",
+   "border": "rgba(139,90,43,0.8)",
+   "text": "S3 Secondary SELL 26085-26115 | round | 1 src, score 1 | pause area only, no entry | void 15m close > 26154",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "S4",
+   "points": [
+    [
+     1797282900,
+     25950.8
+    ],
+    [
+     1797354000,
+     25921.2
+    ]
+   ],
+   "fill": "rgba(37,99,235,0.2)",
+   "border": "rgba(37,99,235,0.8)",
+   "text": "S4 Secondary BUY 25921-25951 | sess | 1 src, score 1 | pause area only, no entry | void 15m close < 25882",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "S5",
+   "points": [
+    [
+     1797282900,
+     25914.8
+    ],
+    [
+     1797354000,
+     25885.2
+    ]
+   ],
+   "fill": "rgba(37,99,235,0.2)",
+   "border": "rgba(37,99,235,0.8)",
+   "text": "S5 Secondary BUY 25885-25915 | round | 1 src, score 1 | pause area only, no entry | void 15m close < 25846",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "S6",
+   "points": [
+    [
+     1797282900,
+     26258.6
+    ],
+    [
+     1797354000,
+     26228.9
+    ]
+   ],
+   "fill": "rgba(139,90,43,0.25)",
+   "border": "rgba(139,90,43,0.8)",
+   "text": "S6 Secondary SELL 26229-26259 | sess | 1 src, score 1 | pause area only, no entry | void 15m close > 26298",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "S7",
+   "points": [
+    [
+     1797282900,
+     25814.8
+    ],
+    [
+     1797354000,
+     25785.2
+    ]
+   ],
+   "fill": "rgba(37,99,235,0.2)",
+   "border": "rgba(37,99,235,0.8)",
+   "text": "S7 Secondary BUY 25785-25815 | round | 1 src, score 1 | pause area only, no entry | void 15m close < 25746",
+   "textColor": "#212121",
+   "fontSize": 11
+  }
+ ]
+}

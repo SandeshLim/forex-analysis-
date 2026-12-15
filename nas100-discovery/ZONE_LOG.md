@@ -27,7 +27,7 @@ All times are UK.
 | NY plan | Secondary buy 26,085–26,115 | 11:30 | | | |
 | NY plan | Secondary sell 26,678–26,707 and 26,711–26,740 | 11:30 | | | |
 
-## 15 Dec 2026 (New York session plan, cut Mon 14 Dec 21:15, ADR 740.6, so reaction ≥ 148 pts, pause 59–148, fail < 59)
+## 15 Dec 2026 (New York session plan, cut Mon 14 Dec 21:15, superseded at 13:47 and removed before NY traded; score only as "not drawn during the session", ADR 740.6, so reaction ≥ 148 pts, pause 59–148, fail < 59)
 
 | Plan | Zone (core) | Known at | First touch | Result | Class |
 |---|---|---|---|---|---|
@@ -42,3 +42,16 @@ All times are UK.
 | NY plan | S5 secondary buy 25,885–25,915 | Mon 21:15 | | | |
 | NY plan | S7 secondary buy 25,785–25,815 | Mon 21:15 | | | |
 | NY plan | S2 secondary buy 25,723–25,753 | Mon 21:15 | | | |
+
+## 15 Dec 2026 (New York session re-cut, cut 13:45, ADR 725.2, so reaction ≥ 145 pts, pause 58–145, fail < 58)
+
+| Plan | Zone (core) | Known at | First touch | Result | Class |
+|---|---|---|---|---|---|
+| NY re-cut | P1 primary sell 26,324–26,353 | 13:45 | | | |
+| NY re-cut | P2 primary sell 26,377–26,406 | 13:45 | | | |
+| NY re-cut | P3 primary sell 26,497–26,526 | 13:45 | | | |
+| NY re-cut | P4 primary sell 26,256–26,285 | 13:45 | | | |
+| NY re-cut | P5 primary, price inside, 26,179–26,208 | 13:45 | | | |
+| NY re-cut | P6 primary buy 25,975–26,004 | 13:45 | | | |
+| NY re-cut | P7 primary buy 25,914–25,943 | 13:45 | | | |
+| NY re-cut | P8 primary buy 26,112–26,141 | 13:45 | | | |
