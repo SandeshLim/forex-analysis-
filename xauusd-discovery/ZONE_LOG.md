@@ -108,3 +108,15 @@ No New York zones were drawn; the live Asia zones expired at 07:00.
 - From 15:00 to 17:00 price stayed in a 20-point box (3684–3704), between a primary buy and a primary sell. Both edges turned price, but neither move reached the 20-point "reaction" mark.
 - 15m tick volume fell from about 8.8k to 2.9k per bar across the window.
 - The sell zone sat only 2.5 points above price at the cut, so there was no approach to it.
+
+## 16 Dec 2026 (morning set, cut 06:15, drawn 06:30–17:00; reviewed and replaced at 13:00)
+
+| Plan | Zone (core) | Known at | First touch | Result | Class |
+|---|---|---|---|---|---|
+| 06:15 | **Primary sell 3682.8–3687.0** (trend-aligned) | 06:15 | 06:30; high 3687.0 at 07:30, exactly the far edge | Low 3648.1 at 09:15, **34.7** from the near edge; no void | **reaction** |
+| 06:15 | Primary buy 3673.2–3677.4 (flags: too close, equal lows) | 06:15 | at the cut | Broken in the 07:45–08:15 drop (exact void close not recorded) | fail |
+| 06:15 | Secondary buy 3660.1–3664.3 | 06:15 | 08:30 | Best 8.9; void at 10:15 | pause, then void |
+| 06:15 | Primary buy 3651.9–3656.1 (counter-trend) | 06:15 | 09:15 | Low 3648.1 (3.8 below the zone, no void); best 13.7 by 13:00 | pause |
+| 06:15 | All other sells and the buys 3641.1, 3630.2 | 06:15 | not touched | — | untouched |
+
+**Flag check (tiny sample).** The only zone flagged "too close" and "equal lows" broke. The trend-aligned primary sell gave a 34.7-point reaction.
