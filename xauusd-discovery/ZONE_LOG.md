@@ -138,3 +138,14 @@ No New York zones were drawn; the live Asia zones expired at 07:00.
 |---|---|---|---|---|---|
 | NY 13:15 | Primary sell 3640.8–3645.0 (last week's low; flag: too close) | 13:15 | 13:15 | High 3648.3 (a 3.3 sweep above the far edge); 15m close 3640.4, back below the zone; low 3625.4 at 13:30, **15.4** from the near edge; no void | pause so far (reaction needs 20) |
 | NY 13:15 | Primary buy 3630.7–3634.9 (counter-trend) | 13:15 | 13:30 (retail-sales spike) | Swept to 3625.4 (5.3 below the zone); 15m close 3636.1, back above the zone; not void (void level 3625.9); best 4.6 above the near edge so far | open |
+
+### 16 Dec, check at 15:26 UK (second New York set)
+- **Primary sell 3640.8–3645.0:** retested from 13:45 to 15:00.
+  - Highs were 3647.1, 3645.0, 3646.2, **3650.0** (14:30), 3649.9 and 3648.3, a run of lower highs after 14:30.
+  - No 15m close above the void level 3649.8. The highest close was 3646.4.
+  - The 14:30 15m candle swept to 3650.0 and closed at 3637.9, back below the zone, on 15.1k tick volume.
+  - Price then fell to 3625.7 (15:15), **15.1** from the near edge.
+  - Still valid; best move 15.4. Class: pause, twice.
+- **Primary buy 3630.7–3634.9:** retested at 15:00–15:15.
+  - Lows 3629.2 and 3625.7; 15m closes 3632.2 and 3631.1 (inside the zone); not void.
+  - Lows of 3625.4 (13:30) and 3625.7 (15:15) now form **equal lows**.
