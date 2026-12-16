@@ -120,3 +120,14 @@ No New York zones were drawn; the live Asia zones expired at 07:00.
 | 06:15 | All other sells and the buys 3641.1, 3630.2 | 06:15 | not touched | — | untouched |
 
 **Flag check (tiny sample).** The only zone flagged "too close" and "equal lows" broke. The trend-aligned primary sell gave a 34.7-point reaction.
+
+## 16 Dec 2026 (New York set, cut 13:00; replaced at 13:18)
+
+| Plan | Zone (core) | Known at | First touch | Result | Class |
+|---|---|---|---|---|---|
+| NY 13:00 | Primary buy 3651.9–3656.1 (price inside at the cut) | 13:00 | at the cut | 13:00 15m candle: low 3634.8, close 3642.1, below the void level 3647.7 | fail |
+| NY 13:00 | Primary buy 3647.3–3651.5 (flag: equal lows) | 13:00 | 13:06 | Same close, below the void level 3643.1 | fail |
+| NY 13:00 | Primary buy 3641.1–3645.3 (last week's low) | 13:00 | 13:10 | Swept to 3634.8 (6.3 below the zone); 15m close 3642.1, back inside, above the void level 3636.9 | open at replacement |
+| NY 13:00 | Sells 3671.7+ and secondary 3658.5 | 13:00 | not touched | — | untouched |
+
+**Move:** 3660 to 3634.8 between 13:00 and 13:10, on 1m volume up to about 5.5× normal, before the 13:30 US retail sales release.
