@@ -1,0 +1,153 @@
+{
+ "symbol": "VANTAGE:NAS100",
+ "plan": "plans/zone_plan_2026-12-15_ny_cut1345.md",
+ "cut_uk": "2026-12-15 13:45",
+ "removed_from_chart_uk": "2026-12-16 08:10",
+ "note": "Rectangles removed from the chart at the start of the 16 Dec London session and kept here so they can be redrawn exactly. Times are Unix seconds (UTC, equal to UK time in December).",
+ "zones": [
+  {
+   "rank": "P1",
+   "points": [
+    [
+     1797342300,
+     26353.3
+    ],
+    [
+     1797354000,
+     26324.3
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P1 Primary SELL 26324-26353 | 4H/1H/sess | 6 src, score 13 | trend SELL: sweep, 15m reclaim, 1m LH, SL +4 | void 15m close > 26425",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P2",
+   "points": [
+    [
+     1797342300,
+     26406.4
+    ],
+    [
+     1797354000,
+     26377.3
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P2 Primary SELL 26377-26406 | 4H/1H/15m/round | 6 src, score 12 | trend SELL: sweep, 15m reclaim, 1m LH, SL +4 | void 15m close > 26443",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P3",
+   "points": [
+    [
+     1797342300,
+     26526.2
+    ],
+    [
+     1797354000,
+     26497.2
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P3 Primary SELL 26497-26526 | 1H/15m/round/sess | 7 src, score 11 | trend SELL: sweep, 15m reclaim, 1m LH, SL +4 | void 15m close > 26615",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P4",
+   "points": [
+    [
+     1797342300,
+     26284.9
+    ],
+    [
+     1797354000,
+     26255.9
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P4 Primary SELL 26256-26285 | 1H/sess | 6 src, score 9 | trend SELL: sweep, 15m reclaim, 1m LH, SL +4 | void 15m close > 26324",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P5",
+   "points": [
+    [
+     1797342300,
+     26207.7
+    ],
+    [
+     1797354000,
+     26178.7
+    ]
+   ],
+   "fill": "rgba(220,38,38,0.22)",
+   "border": "rgba(220,38,38,0.8)",
+   "text": "P5 Primary SELL (inside) 26179-26208 | 4H/1H/round/sess | 5 src, score 8 | PRICE INSIDE: trend SELL only after sweep above + 15m close back in | void 15m close > 26255",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P6",
+   "points": [
+    [
+     1797342300,
+     26004.1
+    ],
+    [
+     1797354000,
+     25975.1
+    ]
+   ],
+   "fill": "rgba(22,163,74,0.22)",
+   "border": "rgba(22,163,74,0.8)",
+   "text": "P6 Primary BUY 25975-26004 | 1H/round/sess | 5 src, score 7 | counter-trend: target/obstacle only | void 15m close < 25926",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P7",
+   "points": [
+    [
+     1797342300,
+     25942.9
+    ],
+    [
+     1797354000,
+     25913.9
+    ]
+   ],
+   "fill": "rgba(22,163,74,0.22)",
+   "border": "rgba(22,163,74,0.8)",
+   "text": "P7 Primary BUY 25914-25943 | 4H/1H/sess | 3 src, score 6 | counter-trend: target/obstacle only | void 15m close < 25881",
+   "textColor": "#212121",
+   "fontSize": 11
+  },
+  {
+   "rank": "P8",
+   "points": [
+    [
+     1797342300,
+     26141.1
+    ],
+    [
+     1797354000,
+     26112.0
+    ]
+   ],
+   "fill": "rgba(22,163,74,0.22)",
+   "border": "rgba(22,163,74,0.8)",
+   "text": "P8 Primary BUY 26112-26141 | 1H/15m/round | 3 src, score 4 | counter-trend: target/obstacle only | void 15m close < 26045",
+   "textColor": "#212121",
+   "fontSize": 11
+  }
+ ]
+}

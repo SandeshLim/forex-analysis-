@@ -55,3 +55,17 @@ All times are UK.
 | NY re-cut | P6 primary buy 25,975–26,004 | 13:45 | | | |
 | NY re-cut | P7 primary buy 25,914–25,943 | 13:45 | | | |
 | NY re-cut | P8 primary buy 26,112–26,141 | 13:45 | | | |
+
+## 16 Dec 2026 (London session plan, cut 08:00, ADR 672.2, so reaction ≥ 134 pts, pause 54–134, fail < 54)
+
+| Plan | Zone (core) | Known at | First touch | Result | Class |
+|---|---|---|---|---|---|
+| London plan | P1 primary sell 26,256–26,283 | 08:00 | | | |
+| London plan | P2 primary, price inside, 25,979–26,006 | 08:00 | | | |
+| London plan | P3 primary sell 26,295–26,322 | 08:00 | | | |
+| London plan | P4 primary buy 25,914–25,941 | 08:00 | | | |
+| London plan | P5 primary sell 26,178–26,204 | 08:00 | | | |
+| London plan | P6 primary sell 26,078–26,105 | 08:00 | | | |
+| London plan | S1 secondary buy 25,725–25,752 | 08:00 | | | |
+| London plan | S2 secondary buy 25,887–25,913 | 08:00 | | | |
+| London plan | S3 secondary buy 25,787–25,813 | 08:00 | | | |
