@@ -131,3 +131,10 @@ No New York zones were drawn; the live Asia zones expired at 07:00.
 | NY 13:00 | Sells 3671.7+ and secondary 3658.5 | 13:00 | not touched | — | untouched |
 
 **Move:** 3660 to 3634.8 between 13:00 and 13:10, on 1m volume up to about 5.5× normal, before the 13:30 US retail sales release.
+
+## 16 Dec 2026, second New York set (cut 13:15): check at 13:49 UK
+
+| Plan | Zone (core) | Known at | First touch | Result so far | Class (provisional) |
+|---|---|---|---|---|---|
+| NY 13:15 | Primary sell 3640.8–3645.0 (last week's low; flag: too close) | 13:15 | 13:15 | High 3648.3 (a 3.3 sweep above the far edge); 15m close 3640.4, back below the zone; low 3625.4 at 13:30, **15.4** from the near edge; no void | pause so far (reaction needs 20) |
+| NY 13:15 | Primary buy 3630.7–3634.9 (counter-trend) | 13:15 | 13:30 (retail-sales spike) | Swept to 3625.4 (5.3 below the zone); 15m close 3636.1, back above the zone; not void (void level 3625.9); best 4.6 above the near edge so far | open |
