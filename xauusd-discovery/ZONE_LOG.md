@@ -92,3 +92,19 @@ No New York zones were drawn; the live Asia zones expired at 07:00.
 | NY 13:15 | Primary buy 3683.7–3688.2 | 13:15 | 13:45 | Same 13:45 close, below the void level 3680.2. Price reclaimed it by 14:45 | fail |
 | NY 13:15 | Primary buy 3673.3–3677.8 (counter-trend) | 13:15 | 13:45 | Low 3672.2 at 14:00 (1.1 below the zone, no 15m close beyond); high 3704.9 by 14:45, 27.1 from the near edge | reaction |
 | NY 13:15 | Secondary buy 3660.4–3664.8 | 13:15 | not touched | — | untouched |
+
+## 15 Dec 2026 (second New York set, cut 14:45, drawn 15:00–17:00; reviewed 16 Dec 05:30)
+
+| Plan | Zone (core) | Known at | First touch | Result | Class |
+|---|---|---|---|---|---|
+| NY 15:00 | Primary sell 3697.1–3701.5 (2.5 above price at the cut) | 14:45 | 15:00 (high 3699.1) | Small pokes above it (3704.2 at 15:45, 3704.3 at 16:15), with 15m closes back inside. Best move below the near edge: 5.5 (low 3691.6 at 16:30). Void after the session: 15m close 3707.8 at 17:30 | fail (range) |
+| NY 15:00 | Secondary buy 3690.5–3694.9 (price at it) | 14:45 | at the cut | Traded through repeatedly between 3684 and 3704 | fail (no edge) |
+| NY 15:00 | Primary buy 3683.7–3688.2 (counter-trend) | 14:45 | 15:30 (low 3684.0) | Up to 3704.3 by 16:15: 16.1 from the near edge, no 15m close below | pause |
+| NY 15:00 | Primary sell 3713.4–3717.8 | 14:45 | 17:45 (after the drawn window) | 18:00 high 3726.7; 15m close 3723.5, just 0.3 above the void level 3723.2; then down to 3711.1 by 19:00 | void (after the window) |
+| NY 15:00 | Primary buy 3672.2–3676.7 | 14:45 | 02:00 on 16 Dec (Asia, after the window) | Low 3670.6, no 15m close below 3666.9; up to 3694.7 by 03:00, 18.0 from the near edge | pause (after the window) |
+| NY 15:00 | Other zones | 14:45 | not touched in the window | — | untouched |
+
+**Note.**
+- From 15:00 to 17:00 price stayed in a 20-point box (3684–3704), between a primary buy and a primary sell. Both edges turned price, but neither move reached the 20-point "reaction" mark.
+- 15m tick volume fell from about 8.8k to 2.9k per bar across the window.
+- The sell zone sat only 2.5 points above price at the cut, so there was no approach to it.
