@@ -183,3 +183,12 @@ Every exit also has an **8-hour time stop** (close at market).
   - 15m, 1H, 4H and 1D bars loaded at the same replay point provide context only.
   - Signals are evaluated only inside the 1m coverage, so that E1, E3 and S2 are always defined.
   - Trades still open at the replay point are closed at the last available price and flagged.
+- **A2 (17 Dec 2026, 22:55 UK, before any results).** Implementation details fixed while writing the code (`batch1_zone_entry_code.js`). None of these were chosen by looking at results.
+  - **(a) The zone used for signals is the drawn core** (4% ADR), as in live use. "Far edge" and "near edge" mean the core's edges.
+  - **(b) Session extremes** use the user's sessions (Asia 00–07, London 08–12, NY 13–17 UK), with the current trading day plus the 2 previous ones.
+  - **(c) Base band** = the far wick to the body edge nearest the later price: demand bases [lowest low, highest body top]; supply bases [lowest body bottom, highest high]. Touches count only before the base is broken by a close beyond its far edge. Broken bases are kept (flip).
+  - **(d) The E3 stop** is the extreme reached on 1m since the sweep started, + 0.5% ADR.
+  - **(e) BM-b stop distances** are resampled from the pool of all G1 signals' S1 risks (in ADR units) found in the same split, which needs two passes.
+  - **(f) Trade simulation** runs on 1m bars where 1m covers the trade's 8 hours, and on 15m otherwise (same-bar stop and target counted as a loss). In discovery, the 1m-only variants (E1, E3, S2) exist only in the live 1m weeks.
+  - **(g) A stop entry (E4)** is counted as a loss if its fill bar also reaches the stop, and the simulation starts at the next bar.
+
