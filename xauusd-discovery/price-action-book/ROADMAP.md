@@ -7,8 +7,8 @@
 | 2 | Read Part I, chapters 1–12 (bars, signal bars, outside bars, second entries, pattern evolution) | notes/ch01 to notes/ch12 | done (17 Dec) |
 | 3 | Read Part II, chapters 13–17 (trend lines, channels, micro channels, horizontal levels) | notes/ch13 to notes/ch17 | done (17 Dec) |
 | 4 | Read Parts III and IV, chapters 18–26 (trend trading and trend day types) | notes/ch18 to notes/ch26 | done (17 Dec) |
-| 5 | Synthesis | Master knowledge base; candidate setups ranked by **testability and expected usefulness** (not by the author's confidence); map of links to our earlier research | **next** |
-| 6 | Turn the top candidates into objective rules, pre-registered before testing | tests/*_protocol.md | pending |
+| 5 | Synthesis | Master knowledge base; candidate setups ranked by **testability and expected usefulness** (not by the author's confidence); map of links to our earlier research | done (17 Dec): SYNTHESIS.md |
+| 6 | Turn the top candidates into objective rules, pre-registered before testing | tests/*_protocol.md | **next**: Batch 1 (zone refinements Z1–Z5, Z9) first |
 | 7 | Backtests on OANDA:XAUUSD | tests/*_report.md; rejected-hypothesis catalogue | pending |
 | 8 | Combine with our levels, testing each added condition one at a time | tests/combo_*.md | pending |
 | 9 | Visual encyclopaedia: annotated TradingView examples of success, failure and ambiguous cases, each marked with the earliest point it was recognisable | encyclopaedia/ | pending |
