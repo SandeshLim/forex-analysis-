@@ -177,4 +177,9 @@ Every exit also has an **8-hour time stop** (close at market).
 - `tests/batch1_zone_entry_report.md`: the results, verdict per question, and the proposed rule changes (if any).
 
 ## Amendments
-(none)
+- **A1 (17 Dec 2026, 22:45 UK, before any results).** Step 0 passed (`batch1_step0_data_check.md`).
+  - Window definition made exact: each validation or holdout window's replay point is **the Friday 20:50 UTC that falls 18 days after the listed start Monday**.
+  - The test period is the 1m coverage that replay returns (about 3–3.7 weeks).
+  - 15m, 1H, 4H and 1D bars loaded at the same replay point provide context only.
+  - Signals are evaluated only inside the 1m coverage, so that E1, E3 and S2 are always defined.
+  - Trades still open at the replay point are closed at the last available price and flagged.
