@@ -10,6 +10,9 @@
 | Ch 7–12 | 155–190 | **yes (17 Dec)** | notes/ch07-12.md | 13 (SS–EEE) | — |
 | Ch 13–17 (Part II) | 191–274 | **yes (17 Dec)** | notes/ch13-17_part2.md | 16 (FFF–UUU) | — |
 | Ch 18–20 (Part III) | 275–322 | **yes (17 Dec)** | notes/ch18-20_part3.md | 16 (VVV–ZZZ, T101–T111) | — |
-| Ch 21–26 (Part IV) | 323–436 | next | | | |
+| Ch 21–26 (Part IV) | 323–436 | **yes (17 Dec)** | notes/ch21-26_part4.md | 16 (T112–T127) | — |
+| Back matter (about the author, website, index) | 437–447 | checked (17 Dec) | — (no trading content) | 0 | — |
+
+**Reading complete (17 Dec 2026):** every chapter of the book has been read and noted. About 160 raw candidates, with heavy overlap; Phase 5 merges and ranks them.
 
 **Figures:** the PDF text includes figure captions but not the images. When a figure matters for a rule, we will read the page image itself and note it here.
