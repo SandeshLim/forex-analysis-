@@ -1,0 +1,27 @@
+# Research roadmap
+
+| Phase | Work | Output | Status |
+|---|---|---|---|
+| 0 | Inventory, roadmap and register | This folder | **done (17 Dec 2026)** |
+| 1 | Read the terms, the introduction and the Part I intro | notes/00 to notes/02 | in progress |
+| 2 | Read Part I, chapters 1–12 (bars, signal bars, outside bars, second entries, pattern evolution) | notes/ch01 to notes/ch12 | pending |
+| 3 | Read Part II, chapters 13–17 (trend lines, channels, micro channels, horizontal levels) | notes/ch13 to notes/ch17 | pending |
+| 4 | Read Parts III and IV, chapters 18–26 (trend trading and trend day types) | notes/ch18 to notes/ch26 | pending |
+| 5 | Synthesis | Master knowledge base; candidate setups ranked by **testability and expected usefulness** (not by the author's confidence); map of links to our earlier research | pending |
+| 6 | Turn the top candidates into objective rules, pre-registered before testing | tests/*_protocol.md | pending |
+| 7 | Backtests on OANDA:XAUUSD | tests/*_report.md; rejected-hypothesis catalogue | pending |
+| 8 | Combine with our levels, testing each added condition one at a time | tests/combo_*.md | pending |
+| 9 | Visual encyclopaedia: annotated TradingView examples of success, failure and ambiguous cases, each marked with the earliest point it was recognisable | encyclopaedia/ | pending |
+| 10 | Prediction framework, entry and risk playbook, daily and weekly checklists | framework/ | pending |
+| 11 | Education programme with Bar Replay exercises | practice/ | pending |
+
+**Phase 7 data (known limits):**
+- OANDA:XAUUSD loads at most about 20,000 bars per timeframe on the chart:
+  - 4H from 2014;
+  - 1H from 2023;
+  - 15m from Feb 2026;
+  - 5m from Aug 2026;
+  - 1m about 3 weeks.
+- 30m, daily, weekly and monthly are expected to reach further back. To be checked.
+- Bar Replay goes back to 2006 but cannot be exported in bulk.
+- **Consequence:** lower-timeframe tests (1m, 5m) will have small samples. The book's 5-minute setups are best tested on 15m and 1H with the longer history, with any 5m test reported as short-sample.
