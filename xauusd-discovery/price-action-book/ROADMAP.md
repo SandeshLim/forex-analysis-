@@ -4,8 +4,8 @@
 |---|---|---|---|
 | 0 | Inventory, roadmap and register | This folder | **done (17 Dec 2026)** |
 | 1 | Read the terms, the introduction and the Part I intro | notes/00 to notes/02 | **done (17 Dec 2026)** |
-| 2 | Read Part I, chapters 1–12 (bars, signal bars, outside bars, second entries, pattern evolution) | notes/ch01 to notes/ch12 | **next** |
-| 3 | Read Part II, chapters 13–17 (trend lines, channels, micro channels, horizontal levels) | notes/ch13 to notes/ch17 | pending |
+| 2 | Read Part I, chapters 1–12 (bars, signal bars, outside bars, second entries, pattern evolution) | notes/ch01 to notes/ch12 | done (17 Dec) |
+| 3 | Read Part II, chapters 13–17 (trend lines, channels, micro channels, horizontal levels) | notes/ch13 to notes/ch17 | **next** |
 | 4 | Read Parts III and IV, chapters 18–26 (trend trading and trend day types) | notes/ch18 to notes/ch26 | pending |
 | 5 | Synthesis | Master knowledge base; candidate setups ranked by **testability and expected usefulness** (not by the author's confidence); map of links to our earlier research | pending |
 | 6 | Turn the top candidates into objective rules, pre-registered before testing | tests/*_protocol.md | pending |
