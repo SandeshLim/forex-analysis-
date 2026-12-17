@@ -35,6 +35,7 @@
     return k ? s / k : NaN; }
   function rng(seed) { let a = seed >>> 0; return function () { a |= 0; a = (a + 0x6d2b79f5) | 0;
       let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  B1.rng = rng; B1.lastClosed = lastClosed; B1.firstAtOrAfter = firstAtOrAfter;
 
   // ---------- context at a cut ----------
   function adrAt(cut) { const H = B1.bars['60']; const i1 = lastClosed(H, 3600, cut); const cur = tdKey(cut);
@@ -43,6 +44,7 @@
       const d = days.get(k) || { h: -1e9, l: 1e9, n: 0 }; d.h = Math.max(d.h, H[i].h); d.l = Math.min(d.l, H[i].l); d.n++; days.set(k, d); }
     const arr = [...days.entries()].filter(([, d]) => d.n >= 12).sort((a, b) => b[0] - a[0]).slice(0, 14);
     return arr.length < 10 ? NaN : arr.reduce((s, [, d]) => s + d.h - d.l, 0) / arr.length; }
+  B1.adrAt = adrAt;
 
   function pivots(bars, i0, i1, k) { const out = [];
     for (let i = Math.max(i0, k); i <= i1 - k; i++) { let isH = true, isL = true;
@@ -80,6 +82,7 @@
     const adr = adrAt(cut); if (!(adr > 0)) return null;
     const M = B1.bars['15'], H = B1.bars['60'], F = B1.bars['240'];
     const m1 = lastClosed(M, 900, cut), h1 = lastClosed(H, 3600, cut), f1 = lastClosed(F, 14400, cut);
+    if (m1 < 300) return null;
     const price = M[m1].c, atr15 = atr(M, m1, 14), src = [];
     const swing = (bars, i0, i1, w, name) => { for (const p of pivots(bars, i0, i1, 3)) { const b = bars[p.i];
         if (p.type === 'H') src.push({ lo: Math.max(Math.max(b.o, b.c), b.h - 0.03 * adr), hi: b.h, w, src: name, t: b.t });
@@ -152,6 +155,7 @@
         if (ws < t0 || we > t1) continue; if (p.wd === 0) continue; // no Sunday sessions
         out.push({ s, ws, we, cut: ws - 900 }); } }
     return out; }
+  B1.windowsBetween = windowsBetween;
 
   function findSweeps(M, z, i0, i1, atr15) { // up to two sweep-and-reclaim events on 15m (first, then second beyond the first's extreme)
     const dir = z.side, far = dir > 0 ? z.core.lo : z.core.hi, ev = []; let ext = null, i = i0;
@@ -240,8 +244,8 @@
 
   // ---------- run over a period ----------
   B1.run = function (t0, t1, opts) { opts = Object.assign({ seed: 20261217 }, opts || {});
-    const W = windowsBetween(t0, t1); const res = []; let n = 0;
-    for (const w of W) { try { res.push(...evalWindow(w, opts)); } catch (e) { res.push({ err: String(e), ws: w.ws }); } n++; }
+    const W = windowsBetween(t0, t1); const res = [];
+    for (const w of W) { try { res.push(...evalWindow(w, opts)); } catch (e) { res.push({ err: String(e), ws: w.ws }); } }
     return res; };
 
   // ---------- statistics ----------
@@ -258,3 +262,7 @@
     for (let r = 0; r < reps; r++) { let s = 0, k = 0; for (let d = 0; d < days.length; d++) { const a = days[Math.floor(R() * days.length)]; for (const x of a) { s += x; k++; } } means.push(k ? s / k : 0); }
     means.sort((a, b) => a - b); return [+means[Math.floor(0.05 * reps)].toFixed(3), +means[Math.floor(0.95 * reps)].toFixed(3)]; };
 })();
+// Driver used for discovery (17 Dec 2026): bars loaded from the live chart into window.__B1.bars['1'|'15'|'60'|'240'] by setResolution
+// + mainSeries().requestMoreData until stable; dataEnd = last 15m close.
+// pass 1: r1 = run(4 Feb 2026, 17 Dec 2026 00:00 UTC); pool = G1 signal riskS1 values; pass 2: run(..., {riskPool: pool}).
+
