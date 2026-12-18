@@ -13,7 +13,7 @@
 | 8 | Combine with our levels, testing each added condition one at a time | tests/phase8_combo_*.md | **done 18 Dec:** the pre-registered combination (0.15-ADR stop + NY + weekly prior) beats the base every year (+0.19 R in the holdout) but is not profitable (+0.04 / +0.06 / −0.17 R). The stop is the one supported change; the weekly filter adds nothing. The playbook has been updated |
 | 9 | Visual encyclopaedia: annotated TradingView examples of success, failure and ambiguous cases, each marked with the earliest point it was recognisable | encyclopaedia/ | pending |
 | 10 | Prediction framework, entry and risk playbook, daily and weekly checklists | framework/ | **first version done 18 Dec:** framework/PLAYBOOK.md (what can and can't be predicted, weekly and session plans, tested entry/risk rules, rejected list, forward-log spec) and framework/CHECKLISTS.md. Built only on tested or measured findings |
-| 11 | Education programme with Bar Replay exercises | practice/ | pending |
+| 11 | Education programme with Bar Replay exercises | practice/ | **version 1 done 18 Dec:** practice/PROGRAMME.md (3 levels: weekly prior and volatility-clock drills, the tested setup on 12 real 2026 NY signals, a "don't" drill, forward-log practice) and practice/ANSWERS.md |
 
 **Phase 7 data (known limits):**
 - OANDA:XAUUSD loads at most about 20,000 bars per timeframe on the chart:
