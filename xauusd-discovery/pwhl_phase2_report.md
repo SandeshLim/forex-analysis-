@@ -149,3 +149,6 @@ S3 flips sign between the two periods, so it is unstable.
 - 1H data only reaches back to 2023. The longer test uses daily bars, which cannot show the order of events within a day.
 - Costs are assumptions, not broker fills.
 - Weekend gaps are included in the week-open entry.
+
+
+> **Note (18 Dec 2026):** the "close back inside → reached mid" rates should be read alongside a random-walk geometry check. In `price-action-book/tests/batch2_levels_report.md` (M09c, daily data 2010–2022), failed breaks of last week's range reached the midpoint at almost exactly the rate a driftless random walk would give from the same price (excess −0.001 to +0.059, not significant out of sample). The midpoint is often just the nearer level.
