@@ -85,6 +85,8 @@
 | 2025 | 37.9 / 49.5% | **80.6 / 63.2%** | 61.1 / 66.0% |
 | 2026 | 39.4 / 49.0% | **71.8 / 62.8%** | 65.7 / 62.2% |
 
+> **Revision (18 Dec 2026, Batch 4c):** the shuffle null used here moves big candles to random times. Re-tested with a **sign-flip null that keeps volatility timing** (`batch4c_timing_report.md`), the London and Asia effects disappear (London excess −0.001 in 2026, +0.036 in 2024–25, n.s.). The descriptions below stay true, but they are explained by *when gold's big candles occur*, not by directional structure. The verdict "SUPPORTED" below should be read as "true as a description; explained by volatility timing".
+
 ## Final verdicts
 | Question | Verdict |
 |---|---|
