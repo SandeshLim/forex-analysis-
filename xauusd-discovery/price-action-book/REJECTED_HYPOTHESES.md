@@ -1,0 +1,38 @@
+# Catalogue of tested hypotheses (OANDA:XAUUSD), as of 18 Dec 2026
+
+Every entry was pre-registered, tested on discovery and validation data with fixed rules, and compared with a random-walk or shuffle/sign-flip null (or with benchmarks and costs). Full numbers are in `tests/*_report.md`.
+
+| ID | Hypothesis | Source | Result | Report |
+|---|---|---|---|---|
+| Base | Zone method v2: primary trend-aligned zone + sweep + 15m reclaim is profitable | our method | **Rejected.** +0.03R (2026), −0.29R (2023–24), −0.25R (2019–21) after costs; no better than arbitrary bands | batch1 |
+| Z1 | Stop-entry beyond the reclaim bar / early 1m entry beats the 15m-close entry | ch 8 | Rejected (stop entry worse in all three splits) | batch1 |
+| Z2 | 1m-swing stop beats the sweep-extreme stop | ch 8, 16 | **Rejected: worse in all three splits** | batch1 |
+| Z3 | The 1m confirmation step adds value | our method | Not supported: the 15m-close entry was better in all three splits | batch1 |
+| Z4 | Second sweep beats first sweep | ch 10, 17 | **Rejected: worse in all three splits** | batch1 |
+| Z5 | A fast approach into a zone reverses more often | ch 15 | Not supported (inconsistent) | batch1 |
+| Z9 | Partial at 1R + breakeven, trailing or no-target exits beat 2R | ch 18 | Not supported | batch1 |
+| M09a–c | A failed break of the previous day / Asia / last week's range goes to the midpoint or the other side | ch 15, 22 | Rejected (matches a random walk; the earlier "61% to mid" is geometry) | batch2 |
+| Z6 | Equal highs/lows break more often than single levels | ch 13, 21 | Not supported | batch2 |
+| Z8 | The first retest after a 4H BOS bounces; it beats later retests | Part III, ch 23 | Rejected | batch2 |
+| M21 | A move of about 1 ADR from the open is exhausted | ch 13 | Rejected | batch2 |
+| M01a | About 80% of reversal attempts in strong trends fail | Part III | Rejected (30–41%, the chance rate) | batch3 |
+| M01b | About 80% of tight-range breakouts fail | ch 15 | Rejected | batch3 |
+| M02 | Spikes give about 60% follow-through | Part III, ch 21 | Rejected (48–52%) | batch3 |
+| M03 | Corrections have two legs | ch 20 | Rejected | batch3 |
+| M05 | Second counter-trend entries beat first entries | ch 10 | Not supported (reversed in the holdout) | batch3 |
+| M15 | Session extremes form in the first hour | ch 12, 23 | **True as a description for London (72–84%) and the opposite for Asia, but explained by volatility timing** (sign-flip null) | batch4, batch4c |
+| M14 | Opening-range size predicts session type | Part IV | Rejected (the apparent effect is mechanical) | batch4 |
+| M16 | London trend → lull → NY resumption | ch 25 | Untestable as defined (rare); London direction doesn't predict NY's first break | batch4 |
+| 4b P1–P3 | At 09:00, the first-hour direction / Asia sweep / close position predicts which London extreme holds | user request | Rejected (geometry only; trades lose) | batch4b |
+| M19 | Follow-through after strong trend days | Part III, ch 24 | Rejected (no stable effect; reversal-prone in some periods) | batch5 |
+| M11 | The 20-gap-bar EMA test leads to a retest of the extreme | ch 6–23 | Rejected | batch5 |
+| M18 | Strong first-bar breakouts of London/NY follow through | ch 23 | Rejected | batch5 |
+
+## Methodological lessons (now standard)
+1. **Check every test on synthetic random walks first.** Four of our first designs had built-in biases:
+   - the horizon truncation;
+   - the bar-touch rule;
+   - opening-range mechanics;
+   - shuffle nulls confounded by volatility timing.
+2. **Use a sign-flip null for timing questions**, so that volatility seasonality isn't mistaken for structure.
+3. **Fixed point costs swamp small stops** in low-price years. Use a minimum stop as a share of ADR.
