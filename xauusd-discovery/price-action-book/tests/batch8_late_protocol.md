@@ -62,4 +62,9 @@ In every test below, **T** is the target the book predicts price reaches first a
 The same synthetic bars as Batch 7 (real times and ranges, random paths). Any bias is fixed by amendment before real data.
 
 ## Amendments
-(none yet)
+- **A1 (18 Dec 2026, 11:50 UK, before real data). Look-ahead bug in M17, fixed.**
+  - The random-walk check gave M17 an excess of **+0.26** on pure noise.
+  - **Cause:** the trading day starts at 23:00 UK, so the evening bars at the start of the day were treated as "after the cut". The test was finding pullbacks *before* the window and scoring them on a move it had already seen.
+  - **Fix:** only bars after the 8 window bars count. M17 is now −0.000 (200 local runs).
+  - **The other tests** average within ±0.006 over 200 local runs, and within ±0.013 over 32 browser runs with real bar times and ranges. M07 and Z7 lean about +0.005 (z about 2.5 locally), well inside the ±0.02 no-evidence band. Nothing else changed.
+  - **Batch 7 checked for the same bug:** M12 only uses the 8 window bars and the session's last close, and its reference sessions (London 08–12 for NY; Asia 00–07 for London) never include the 23:00 bars. Not affected.
