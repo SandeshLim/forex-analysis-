@@ -26,7 +26,7 @@ Short versions of `PLAYBOOK.md`. Every line is backed by a test or a measured fa
 ## A setup (all must be true)
 - [ ] Price **sweeps beyond** a trend-aligned primary zone's far edge.
 - [ ] A **15m candle closes back inside**. Enter at that close (no 1m wait, no stop order above the bar).
-- [ ] Stop **0.15 × ADR** from entry (fixed). Make sure it's beyond the sweep extreme; skip the trade if the sweep went further than that.
+- [ ] Stop **0.15 × ADR** from entry, fixed. This is the tested version, even if the sweep wick reaches beyond it.
 - [ ] Target **2R**. No partials, no breakeven move.
 - [ ] Not a second sweep of the same zone.
 - [ ] Not a touch entry, and not a pullback to a broken level on its own.

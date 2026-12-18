@@ -116,7 +116,7 @@ Nothing above is a proven edge, so the only honest path is to collect clean forw
 | Week prior (last week's close quarter) | top |
 | Zone (rank, side, core) | primary buy 4312–4316 |
 | Trigger | sweep + 15m reclaim (Y/N), time |
-| Entry, stop, stop as ADR fraction, target | 4318 / 4306 / 0.13 → skip (< 0.15) |
+| Entry, stop, stop as ADR fraction, target | 4318 / 4302.4 (0.15 × ADR 104) / 4349.2 (2R) |
 | Outcome in R after real spread | +2 / −1 / skipped |
 | Notes: what you saw *before* the outcome | |
 
