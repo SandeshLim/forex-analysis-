@@ -27,6 +27,12 @@ Every entry was pre-registered, tested on discovery and validation data with fix
 | M19 | Follow-through after strong trend days | Part III, ch 24 | Rejected (no stable effect; reversal-prone in some periods) | batch5 |
 | M11 | The 20-gap-bar EMA test leads to a retest of the extreme | ch 6–23 | Rejected | batch5 |
 | M18 | Strong first-bar breakouts of London/NY follow through | ch 23 | Rejected | batch5 |
+| B1 | Two-bar reversal at a 10-bar extreme, entry beyond both bars | ch 6 | Not supported | batch6 |
+| B2 | Outside-bar breakout entries are poor | ch 7 | Not supported (no effect) | batch6 |
+| B3 | Inside-bar colour after a breakout bar predicts continuation | ch 6 | Not supported (the sign flips) | batch6 |
+| B4 | ii counter-trend breakouts beat with-trend ones | ch 6 | Not supported | batch6 |
+| B6 | A shaved-close trend bar in a strong trend → continuation | ch 6 | **Passed the protocol, but the effect is tiny** (+0.003 / +0.058 / +0.011); not tradeable after costs | batch6 |
+| B7 | A strong reversal bar beats a weak one at a 20-bar extreme | ch 5 | Not supported | batch6 |
 
 ## Methodological lessons (now standard)
 1. **Check every test on synthetic random walks first.** Four of our first designs had built-in biases:
