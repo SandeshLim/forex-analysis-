@@ -33,3 +33,5 @@
 - Its favourite trend-pullback setup (the 20-gap-bar test of the EMA) behaves like a random walk on 4H and 1H.
 - Strong opening-bar breakouts are coin flips.
 - Together with Batches 1–4c, **no directional price-action rule from the book has shown an edge on OANDA:XAUUSD.**
+
+> **Note (18 Dec, Batch 6 A1):** the M18 measure has a small positive bias from the stop-entry fill bar (up to about +0.05 on random walks). The validation +0.060 is probably mostly this bias. The verdict is unchanged.
