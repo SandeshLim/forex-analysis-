@@ -47,6 +47,7 @@ Every entry was pre-registered, tested on discovery and validation data with fix
 | M17 | Small-pullback trend resumes after a 1.5× pullback | ch 18, 23 | Not supported (wrong sign in all splits; few events) | batch8 |
 | M20 | Last-hour drift with the daily trend | ch 18 | Not supported; below costs either way | batch8 |
 | Z7 | Breakout pullback to a broken 1H level resumes | ch 17, 18 | Not supported (slightly negative in all splits) | batch8 |
+| P8 | Combined rule (zone signal + 0.15-ADR stop + NY + weekly prior) is profitable | Phase 8 | **Not supported** (+0.04 / +0.06 / −0.17 R). The improvement over the base is supported (+0.01 / +0.26 / +0.19 R) | phase8 |
 
 ## Methodological lessons (now standard)
 1. **Check every test on synthetic random walks first.** Four of our first designs had built-in biases:

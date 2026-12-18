@@ -14,7 +14,7 @@ Short versions of `PLAYBOOK.md`. Every line is backed by a test or a measured fa
 - [ ] Note the 4H trend (last 4H break of structure) and ADR (14 days).
 
 ## Before each session (Asia 23:00, NY 13:00)
-- [ ] ADR and ATR15 noted; minimum stop = **0.15 × ADR**.
+- [ ] ADR and ATR15 noted; stop distance = **0.15 × ADR**.
 - [ ] Zone map drawn. It is a map, not a signal.
 - [ ] Which zones are **trend-aligned primary**? Only these can be traded. Counter-trend primary zones are targets or obstacles; secondary zones are pauses.
 - [ ] The volatility clock:
@@ -26,11 +26,12 @@ Short versions of `PLAYBOOK.md`. Every line is backed by a test or a measured fa
 ## A setup (all must be true)
 - [ ] Price **sweeps beyond** a trend-aligned primary zone's far edge.
 - [ ] A **15m candle closes back inside**. Enter at that close (no 1m wait, no stop order above the bar).
-- [ ] Stop just beyond the sweep extreme (+0.5% ADR), and **at least 0.15 ADR** from entry. Otherwise skip it.
+- [ ] Stop **0.15 × ADR** from entry (fixed). Make sure it's beyond the sweep extreme; skip the trade if the sweep went further than that.
 - [ ] Target **2R**. No partials, no breakeven move.
 - [ ] Not a second sweep of the same zone.
 - [ ] Not a touch entry, and not a pullback to a broken level on its own.
-- [ ] Size: minimum or paper. **The signal is not proven profitable** (−0.25 to +0.03 R across 2019–2026).
+- [ ] NY session (13:00–17:00).
+- [ ] Size: minimum or paper. **Not proven profitable:** the best combination was about breakeven in 2024–26 and lost in 2019–23.
 
 ## After the session (5 minutes)
 - [ ] Log every planned setup in `ZONE_LOG.md`, taken or not: zone, trigger time, entry, stop (ADR fraction), outcome in R after the real spread.

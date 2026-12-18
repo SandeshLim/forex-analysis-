@@ -29,7 +29,7 @@ Each rule carries a tag:
    - A top-quarter close → expect PWH to be taken (about 88%).
    - A bottom-quarter close → expect PWL to be taken (about 80–85%).
    - A middle close → no prior.
-   - **Treat it as a target/context, not an entry.** Buying the week open for PWH is roughly what gold's upward drift earned; it isn't a separate edge.
+   - **Treat it as a target/context, not an entry.** Phase 8 found that filtering zone trades by it adds nothing. Buying the week open for PWH is roughly what gold's upward drift earned; it isn't a separate edge.
 3. **Expect it early:** about half of PWH/PWL breaks happen on Monday, often at the Sunday open or in Asia.
 4. **After a break, wait for the daily close:**
    - A close beyond the level was followed by continuation about two-thirds of the time [DESCRIPTIVE].
@@ -55,6 +55,7 @@ The zone signal itself is **not profitable** under realistic costs:
 - 2026: +0.03 R;
 - 2023–24: −0.29 R;
 - 2019–21: −0.25 R.
+- With all three supported pieces combined (0.15-ADR stop + NY only + weekly prior): **+0.04 R in 2026, +0.06 R in 2024–25, −0.17 R in 2019–23** (Phase 8). The combination is better than the base every year, but still not profitable.
 
 So the rules below only make the *mechanics* less bad. **Trade minimum size or paper-trade, and keep the forward log in section 6.**
 
@@ -64,8 +65,8 @@ So the rules below only make the *mechanics* less bad. **Trade minimum size or p
 | **No touch entries.** Touch entries lost −27R over 165 trades | [TESTED] earlier zone study | `../../ZONE_METHOD.md` |
 | **Entry: the close of the 15m reclaim bar.** It beat the 1m-confirmed entry in every split (+0.29 / +0.07 / +0.17 R) | [CONSISTENT] batch 1 Z3 | The 1m step hasn't earned its place |
 | **Don't use the book's stop entry beyond the reclaim bar.** It was worse in every split (−0.29 to −0.50 R) | [TESTED] batch 1 Z1 | |
-| **Stop: beyond the sweep extreme.** Never at the 1m higher low / lower high (worse in every split, −0.26 to −0.38 R) | [TESTED] batch 1 Z2 | |
-| **Minimum stop of about 0.15 ADR.** A fixed 0.15-ADR stop did better in every split (+0.04 / +0.15 / +0.08 R), partly because it dilutes costs | [CONSISTENT] batch 1 S4 | If the sweep stop is smaller than that, skip or widen |
+| **Never put the stop at the 1m higher low / lower high** (worse in every split, −0.26 to −0.38 R) | [TESTED] batch 1 Z2 | |
+| **Stop: a fixed 0.15 × ADR from entry** (instead of the tight sweep-extreme stop). It beat the sweep stop in 2026, 2024–25 and every holdout year 2019–23 (+0.04 / +0.20 / +0.15 R) | [TESTED] Phase 8 (`../tests/phase8_combo_report.md`) | The one rule change with consistent support. Part of the gain is that the spread becomes a smaller share of risk |
 | **Target 2R, no partials, no move to breakeven.** No exit variant beat it consistently; half at 1R + breakeven was never better | [TESTED] batch 1 Z9 | |
 | **Don't treat a second sweep as a better setup.** It was worse in every split (−0.08 to −0.15 R) | [TESTED] batch 1 Z4 | |
 | Costs: assume 0.6 points round trip (0.8 in Asia). At double costs the 2026 result turns negative | [TESTED] batch 1 | Check your broker's real spreads |
