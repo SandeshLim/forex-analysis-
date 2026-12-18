@@ -9,7 +9,7 @@
 | 4 | Read Parts III and IV, chapters 18–26 (trend trading and trend day types) | notes/ch18 to notes/ch26 | done (17 Dec) |
 | 5 | Synthesis | Master knowledge base; candidate setups ranked by **testability and expected usefulness** (not by the author's confidence); map of links to our earlier research | done (17 Dec): SYNTHESIS.md |
 | 6 | Turn the top candidates into objective rules, pre-registered before testing | tests/*_protocol.md | in progress: Batch 1 protocol frozen 17 Dec (tests/batch1_zone_entry_protocol.md) |
-| 7 | Backtests on OANDA:XAUUSD | tests/*_report.md; rejected-hypothesis catalogue | Batches 1–4 done 18 Dec. Batches 1–3 not supported. **Batch 4: M15 supported for London (extreme in the first hour, 72–84% vs 63–66% chance) and Asia (the opposite, extremes late)**; M14 and M16 not supported or untestable. **next**: Batch 5 (Tier B), plus a new London side-holding protocol |
+| 7 | Backtests on OANDA:XAUUSD | tests/*_report.md; rejected-hypothesis catalogue | Batches 1–4c done 18 Dec. Nothing directional survived: zones, levels, the book's trend claims and London side-holding are all not supported. The session-extreme timing (Batch 4) is explained by volatility timing (4c). Usable output: an hour map of daily extremes. **next**: Batch 5 (Tier B), now with the sign-flip null as standard |
 | 8 | Combine with our levels, testing each added condition one at a time | tests/combo_*.md | pending |
 | 9 | Visual encyclopaedia: annotated TradingView examples of success, failure and ambiguous cases, each marked with the earliest point it was recognisable | encyclopaedia/ | pending |
 | 10 | Prediction framework, entry and risk playbook, daily and weekly checklists | framework/ | pending |
