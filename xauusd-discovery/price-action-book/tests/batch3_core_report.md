@@ -38,5 +38,25 @@
 2. **One idea pointed the book's way every time: M05, first vs second entry.** Fading the end of a 4+ bar run failed more often than chance (36–47% vs 50%), and the second attempt did better than the first in all four splits (+0.06 to +0.15). But there were only 13–34 events per split, and no single result was significant. It stays a **candidate**, not a finding. A larger sample needs 15m data (Bar Replay windows) or pooled timeframes. That would be a new protocol.
 3. **The author's numbers depend on definitions.** He says so himself. Our definitions are one reasonable, mechanical version. A discretionary reader could pick events differently, but such a selection can't be tested without hindsight.
 
-## Holdout
-Not opened at the time these verdicts were written (see below).
+## Holdout (4H, 2023 – 16 Dec 2026): opened once, after the verdicts above were committed (commit ab16f79)
+| # | Test | Holdout |
+|---|---|---|
+| 1 | M01a | n 85: 37.6% vs chance 35.2% (+0.03, p 0.64) |
+| 2 | M01b | n 27: 44.4% vs 52.1% (−0.08) |
+| 3 | M02 spike | n 80: 47.5% |
+| 4 | M02 spike − range | +0.01 |
+| 5 | M03 | n 96: 54.7% vs 61.0% (−0.06, p 0.18) |
+| 6 | M05 first entry | n 17: 41.2% (−0.09) |
+| 7 | **M05 second − first** | **n 10/17: −0.31** (second entries 10%, first 41%) |
+
+The holdout agrees that **M01–M03 are indistinguishable from chance**. **The M05 "second entry is better" pattern reversed** in the holdout (tiny sample), so the candidate from the reading section above is weakened. The first-entry-fails part was again below 50%, but not significantly.
+
+## Final verdicts
+**None of the book's core quantitative trend claims holds on OANDA:XAUUSD 4H or 1H under mechanical definitions:**
+- 80% of reversal attempts fail;
+- 80% of breakouts fail;
+- 60% odds in spikes;
+- two-leg corrections;
+- second entries better.
+
+Across 12 years of 4H data, gold's moves after these patterns match a random walk. The only consistent hint is that fading the end of a 4+ bar run tends to lose (36–47% across five splits). That is "don't fight a run". It's weak, with small samples, and its natural form ("join the run") wasn't tested here. It's a candidate for M06 in Batch 5.
