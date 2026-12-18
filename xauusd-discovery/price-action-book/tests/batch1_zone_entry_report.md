@@ -1,7 +1,7 @@
 # Batch 1 report: zone-entry refinements (Z1–Z5, Z9)
 
 **Protocol:** `batch1_zone_entry_protocol.md` (with amendments A1, A2). **Code:** `batch1_zone_entry_code.js`.
-**Status:** discovery done (17 Dec 2026); **validation done and verdicts written (18 Dec 2026)**; the holdout has not been opened.
+**Status:** discovery done (17 Dec 2026); **validation done and verdicts written (18 Dec 2026)**; **holdout opened once and reported (18 Dec 2026, 07:45–08:00 UK). Batch 1 is closed.**
 
 ---
 
@@ -267,4 +267,75 @@ Day-block bootstrap, 10,000 resamples. Holm correction at family α = 0.10.
 4. **Don't take half at 1R and move to breakeven**, and **don't treat a second sweep as a better setup.**
 5. **Costs dominate small stops.** With gold's 2023–24 ranges, a 2-point stop against a 0.6-point cost can't work. Any future rule should set the minimum stop as a share of ADR, and costs should be measured from the user's actual broker spreads. This becomes a new protocol item, not an amendment, because it was found after seeing results.
 6. **No live rule changes** under the protocol's policy (no "supported" improvement). The S2 rejection doesn't affect the live rule, which already uses S1.
-## Part 3: Holdout (6 windows, 2019–21): pending, opened only after the validation verdicts are committed
+## Part 3: Holdout (6 Bar Replay windows, 2019–21): opened once, 18 Dec 2026
+
+**Order of events:** the validation verdicts were committed first (commit e84f76f). The user then approved the holdout run.
+
+**Data:**
+
+| Window | 1m coverage | Note |
+|---|---|---|
+| H1 | 24 Mar – 18 Apr 2019 | Replay point fell on Good Friday, so the last bar is Thu 18 Apr |
+| H2 | 9 Jun – 28 Jun 2019 | |
+| H3 | 19 Apr – 8 May 2020 | |
+| H4 | 28 Jun – 17 Jul 2020 | |
+| H5 | 9 Aug – 28 Aug 2020 | |
+| H6 | 8 Aug – 27 Aug 2021 | |
+
+- Context per window: 15m about 20–21.6k bars, 1H 20.6–25.7k, 4H 20.3–21.2k.
+- The chart was restored afterwards: replay off, live 1m, autoscale off, studies unchanged.
+- Same code, parameters and frozen Z5 cut points. No errors.
+- Median ADR 25.9 points; median risk 1.88 points.
+
+### 3.1 Baseline
+| Group | n | Win % | Expectancy (R, protocol costs) | 90% CI | PF |
+|---|---|---|---|---|---|
+| **G1, E2/S1/X1** | 198 | 34.3 | **−0.254** | −0.374 to −0.126 | 0.60 |
+| G1, E1/S1/X1 (the live rule) | 164 | 32.3 | **−0.277** | −0.411 to −0.136 | 0.57 |
+| Control bands | 436 | 41.5 | −0.127 | −0.294 to +0.050 | 0.78 |
+| Random trend entries | — | — | −0.450 | — | — |
+
+- **Exploratory:** G1 gross +0.044; with costs scaled to ADR −0.052. Control bands gross +0.221.
+- **By window:** H1 −0.29, H2 −0.05, H3 −0.40, H4 −0.26, H5 +0.15, H6 −0.54.
+- **By session:** Asia −0.44, London −0.38, NY −0.07.
+- **Touch reactions (≥ 20% ADR):** G1 45.8% vs control bands 48.8%.
+
+**In the holdout, the primary trend-aligned zones did *worse* than nearby arbitrary bands.** They only beat random trend entries.
+
+### 3.2 Same-sign check for each comparison (holdout difference)
+| # | Comparison | Discovery | Validation | Holdout | Consistent? |
+|---|---|---|---|---|---|
+| 1 | G1 − control bands | +0.20 | +0.06 | **−0.13** | No |
+| 2 | G1 − random trend entries | +0.30 | +0.12 | +0.20 | Yes |
+| 3 | E2 − E1 (drop the 1m confirmation) | +0.29 (n 26) | +0.07 | **+0.17** | Yes |
+| 4 | E3 − E1 | −0.01 | +0.13 | +0.24 | No |
+| 5 | E4 − E1 | (E4 < E2 by 0.39) | −0.04 | **−0.29** | Yes (E4 worse) |
+| 6 | S3 − S1 | 0.00 | −0.02 | −0.05 | No difference |
+| 7 | S4 − S1 | +0.04 | +0.15 | +0.08 | Yes |
+| 8 | **S2 − S1** | −0.04 (n 26) | **−0.38 (Holm pass)** | **−0.26** | **Yes: confirmed** |
+| 9 | X2 − X1 | +0.01 | −0.02 | +0.02 | No difference |
+| 10 | X3 − X1 | −0.08 | −0.04 | 0.00 | Mostly negative |
+| 11 | X4 − X1 | −0.03 | +0.09 | +0.10 | No |
+| 12 | Second − first sweep | −0.13 | −0.08 | **−0.15** | **Yes (second worse)** |
+| 13 | Fast − slow approach, reaction rate | −7.6 pts | +3.9 pts | −20.1 pts | No |
+
+## Final verdicts for Batch 1
+
+| Question | Final verdict |
+|---|---|
+| **Is the zone-method signal (primary, trend-aligned zone + sweep and 15m reclaim) profitable?** | **No.** +0.03 R in 2026, −0.29 R in 2023–24, −0.25 R in 2019–21, under the pre-registered costs. Even gross it's only +0.02 to +0.16 R. It **does not beat arbitrary nearby bands consistently** (it was worse in the holdout). The consistent result is only that it beats random entries in the trend direction. |
+| Z3: 1m confirmation | **Not supported as useful.** Entering at the 15m reclaim close did better than the 1m-confirmed entry in all three splits (+0.29, +0.07, +0.17). It failed the strict multiple-testing threshold in validation, so this is "suggestive", but there's no evidence for the 1m step. |
+| Z2: stops | **The 1m swing stop (S2) is rejected (confirmed worse in every split).** The fixed 0.15 ADR stop (S4) was better in every split but never significant, and is probably partly cost dilution. Reclaim-bar stop = sweep stop. |
+| Z1: entry timing | **The stop entry beyond the reclaim bar (E4) is worse** (every split). The early 1m entry (E3) is inconsistent. |
+| Z9: exits | No exit beat the 2R target consistently. Half at 1R + breakeven was never better. |
+| Z4: second sweep | **Rejected, and the opposite of the book:** second sweeps did worse than first sweeps in every split. |
+| Z5: approach speed | **Not supported** (inconsistent sign across splits). |
+
+**What changes in practice (written into ZONE_METHOD.md as an evidence note, not as rule changes, per protocol policy):**
+- The zones are a **map of likely reaction areas, not a trading edge**. Their reaction rate on first touch equals that of arbitrary nearby bands in every split (41/41%, 43/42%, 46/49%).
+- If the user keeps trading from them:
+  - enter at the 15m close (the 1m step adds nothing);
+  - never put the stop at the 1m higher low or lower high;
+  - don't treat second sweeps as better;
+  - keep the size small, because there's no proven edge.
+- **Costs and tiny stops kill this setup** whenever gold's daily range is small. Future protocols will require a minimum stop as a share of ADR and use the user's real spreads.
