@@ -65,4 +65,41 @@
 - **M14a and M14b are not supported.** There's a slight negative ρ (smaller opening ranges are followed by somewhat more extra range than the shuffle predicts), but it isn't significant after correction, and M14b is flat.
 - **M16 can't be tested** under its definition (7 events in two years).
 - These are "supported" only if the holdout has the same sign.
-## Part 3: Holdout: pending (2019 and 2021)
+## Part 3: Holdout (Bar Replay 15m: 31 Jan – 27 Dec 2019 and 31 Jan – 31 Dec 2021); opened once, after commit 1b8ebf0
+| # | Test | Holdout result | p |
+|---|---|---|---|
+| 1 | **M15 Asia** | **38.5%** vs null 47.6%, excess **−0.092** (−0.129 to −0.054) | <0.001 |
+| 2 | **M15 London** | **80.4%** vs null 64.1%, excess **+0.164** (+0.133 to +0.193) | <0.001 |
+| 3 | M15 NY | 70.6% vs 64.8%, +0.058 (+0.023 to +0.095) | 0.006 |
+| 4 | M14a | ρ −0.004 | 0.87 |
+| 5 | M14b | +0.017 | 0.33 |
+| 6 | M16 | n = 3 | — |
+
+**Year by year (first-hour extreme: real / shuffle null):**
+
+| Year | Asia | London | NY |
+|---|---|---|---|
+| 2019 | 43.7 / 47.0% | **83.6 / 63.4%** | 70.0 / 64.9% |
+| 2021 | 33.3 / 48.2% | **77.3 / 64.7%** | 71.3 / 64.7% |
+| 2024 | 34.3 / 49.5% | **74.2 / 65.6%** | 68.5 / 63.6% |
+| 2025 | 37.9 / 49.5% | **80.6 / 63.2%** | 61.1 / 66.0% |
+| 2026 | 39.4 / 49.0% | **71.8 / 62.8%** | 65.7 / 62.2% |
+
+## Final verdicts
+| Question | Verdict |
+|---|---|
+| **M15 London: the session high or low forms in the first hour (08:00–09:00) more often than chance** | **SUPPORTED.** The same sign in all five years, Holm-significant in validation, and confirmed in the holdout. Typical rate **72–84%**, vs 63–66% for the same candles in random order. **This is the first book claim confirmed on gold**, in the London session only. |
+| **M15 Asia: the session's extreme forms in the first hour *less* often than chance** | **SUPPORTED (the opposite of the book's claim for this session).** 33–44% vs 47–50% in every year. Asia's high or low tends to come later. About half of Asia sessions set one extreme in the last hour (06:00–07:00). |
+| M15 NY | **Not supported** (inconsistent: +0.04, 0.00, +0.06). |
+| M14a / M14b: opening-range size predicts the rest of the session | **Not supported.** The apparent effect is mechanical. |
+| M16: London trend → lull → NY resumption | **Untestable as defined** (3–7 qualifying days a year). London's direction didn't predict NY's first breakout of the lull range (50.5% vs 50.1% in 2026). |
+
+**Exploratory description, all five years (not a tested edge):**
+- **London keeps one side of its first-hour range** (doesn't break both sides) in **72–83% of sessions**.
+- On up sessions, the first hour usually holds the low, and vice versa (65–74%). Part of that is mechanical: an early extreme is naturally the opposite of the net move.
+- **What's still unknown is whether you can tell *which* side will hold, early enough to use it.** That becomes a new candidate protocol (London first-hour side-holding prediction, using Asia's range, the overnight trend and the first-30-minute direction).
+
+**Practical reading for the user (who avoids trading London):**
+- By around 09:00 UK, London has usually already printed one of its two extremes.
+- A trade that relies on London making a fresh high *and* a fresh low later is unlikely.
+- For Asia, expect the high or low to come late, often in the hour before London. Asia's early range is a poor guide to its full range.
