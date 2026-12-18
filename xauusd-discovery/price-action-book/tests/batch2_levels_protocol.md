@@ -131,4 +131,14 @@
 - **The Bar Replay holdout** depends on 1H loading about 4 years. If coverage is shorter, the holdout is whatever loads, and this is recorded.
 
 ## Amendments
-(none)
+- **A1 (18 Dec 2026, 08:25 UK, before any real-data result).** A check of the code on **synthetic random-walk data** (no edge by construction) showed biases in the method as written:
+  - Excluding events that don't resolve within the horizon favours the nearer barrier (for example, a "−0.056 excess" on pure noise for the opposite-boundary target).
+  - The M21 rule for the bar that first touches the level biased results against the retrace (about −0.07).
+  - The Z8 raw hit-rate difference between first and later retests was −0.12 on noise, because their p0 values differ.
+
+  **Fixes** (re-checked on 7 random-walk seeds; the remaining excesses are within noise):
+  1. **Probability analyses have no time horizon.** Each event resolves when either barrier is hit, or stays unresolved at the end of the data. Horizons still apply to the trade versions.
+  2. **A same-bar tie of T and S counts as 0.5** in the probability analyses. Trades still count a tie as a loss.
+  3. **M21:** the reference price is the **close of the bar that first reached the level**, with T and S fixed relative to the level. Touches inside that bar are ignored. If that close is already beyond S or T, the outcome is set (p0 = 0 or 1). The fade trade enters at that close.
+  4. **Z8 primary (ii)** becomes the difference in **excess** (hit − p0) between k = 1 and k ≥ 2, not the raw hit-rate difference.
+  5. **Z6** compares break rates between two kinds of level and doesn't use the null, so it is unchanged. Its random-walk check showed no difference (+0.005, p = 0.89).
