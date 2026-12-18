@@ -9,7 +9,7 @@
 | 4 | Read Parts III and IV, chapters 18–26 (trend trading and trend day types) | notes/ch18 to notes/ch26 | done (17 Dec) |
 | 5 | Synthesis | Master knowledge base; candidate setups ranked by **testability and expected usefulness** (not by the author's confidence); map of links to our earlier research | done (17 Dec): SYNTHESIS.md |
 | 6 | Turn the top candidates into objective rules, pre-registered before testing | tests/*_protocol.md | in progress: Batch 1 protocol frozen 17 Dec (tests/batch1_zone_entry_protocol.md) |
-| 7 | Backtests on OANDA:XAUUSD | tests/*_report.md; rejected-hypothesis catalogue | Batch 1 discovery + validation done 18 Dec (no variant supported; baseline not profitable out of sample); holdout unopened. Batch 2 done 18 Dec: all 8 tests matched a random walk (holdout unopened). **next**: Batch 3 (book core claims M01, M02, M03, M05) |
+| 7 | Backtests on OANDA:XAUUSD | tests/*_report.md; rejected-hypothesis catalogue | Batches 1–3 done 18 Dec: zone entry rules, levels/ranges and the book's core trend claims all **not supported** (they match a random walk or lose after costs). **next**: Batch 4 (session structure: M14, M15, M16) |
 | 8 | Combine with our levels, testing each added condition one at a time | tests/combo_*.md | pending |
 | 9 | Visual encyclopaedia: annotated TradingView examples of success, failure and ambiguous cases, each marked with the earliest point it was recognisable | encyclopaedia/ | pending |
 | 10 | Prediction framework, entry and risk playbook, daily and weekly checklists | framework/ | pending |
