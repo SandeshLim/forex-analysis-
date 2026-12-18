@@ -33,6 +33,13 @@ Every entry was pre-registered, tested on discovery and validation data with fix
 | B4 | ii counter-trend breakouts beat with-trend ones | ch 6 | Not supported | batch6 |
 | B6 | A shaved-close trend bar in a strong trend → continuation | ch 6 | **Passed the protocol, but the effect is tiny** (+0.003 / +0.058 / +0.011); not tradeable after costs | batch6 |
 | B7 | A strong reversal bar beats a weak one at a 20-bar extreme | ch 5 | Not supported | batch6 |
+| M08a | A spike is followed by a measured move (spike height projected) more often than chance | ch 6, 15, 21 | Not supported (−0.043 / −0.018 / +0.006) | batch7 |
+| M08b | The measured-move target is a turning point (vs placebo 0.75× / 1.25× levels) | ch 6, 21–22 | Not supported (sign flips) | batch7 |
+| B8a | A third push (three pushes / wedge) is followed by a counter-trend break | ch 15, 21, 24, 26 | Not supported; the opposite is about −0.01, read as no effect | batch7 |
+| B8b | Channels end on the third push more than the second | ch 15 | Not supported | batch7 |
+| B8c | Shrinking stairs (smaller last push) make the reversal more likely | ch 14, 15 | Not supported | batch7 |
+| M12a | The ch 19 strength checklist at 2 hours into NY predicts the rest of the day | ch 19 | Not supported: unstable by year (+0.18 to −0.12), about 0 pooled | batch7 |
+| M12b | The checklist predicts better than plain momentum | ch 19 | Not supported | batch7 |
 
 ## Methodological lessons (now standard)
 1. **Check every test on synthetic random walks first.** Four of our first designs had built-in biases:
@@ -42,3 +49,4 @@ Every entry was pre-registered, tested on discovery and validation data with fix
    - shuffle nulls confounded by volatility timing.
 2. **Use a sign-flip null for timing questions**, so that volatility seasonality isn't mistaken for structure.
 3. **Fixed point costs swamp small stops** in low-price years. Use a minimum stop as a share of ADR.
+4. **A year that looks strong is not evidence.** M12a was Holm-significant in 2024–25 and reversed in 2026; individual years swung between +0.18 and −0.12. Always require the same sign across splits.

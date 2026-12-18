@@ -54,3 +54,36 @@ Descriptive (2024–25):
 | M12b | **Not supported** | Sign flips |
 
 Holdout (2019, 2021, 2022, 2023): B8a only, with the reversed direction stated in advance: **expect excess < 0**. M12a is also run as information only, because its validation result was strong, but its verdict can't change.
+
+## Holdout: 2019, 2021, 2022, 2023 (15m replay loads; never used for any Batch 7 question)
+| Test | Expected (stated before) | n | Pooled | 90% CI | p | 2019 / 2021 / 2022 / 2023 |
+|---|---|---|---|---|---|---|
+| B8a (third push → counter-trend break) | < 0 (against the book) | 1,114 | −0.009 | −0.033 to 0.016 | 0.58 | −0.032 / +0.009 / −0.031 / +0.022 |
+| M12a (information only) | | 4 years of days | −0.003 | −0.078 to 0.071 | 0.95 | +0.120 / −0.092 / +0.134 / −0.119 |
+
+Also for information (holdout pooled):
+- B8b −0.015. Push excess: two +0.007, three −0.009, four or more +0.019.
+- M08a +0.006, M08b +0.001.
+- NY first-2-hour continuation to the close: 49%.
+
+## Final verdicts
+| Test | Verdict |
+|---|---|
+| M08a measured move reached more often than chance | **Not supported.** −0.043 / −0.018 / +0.006 |
+| M08b the measured move is a turning point | **Not supported.** +0.078 / −0.007 / +0.001 |
+| B8a a third push leads to reversal | **Not supported.** The opposite technically keeps its sign in all three splits (−0.004 / −0.051 / −0.009). But the discovery and holdout values sit inside the pre-stated ±0.02 no-evidence band and next to the random-walk lean (−0.007). Two of the four holdout years are positive. **Read as no effect either way.** |
+| B8b third push beats second push | **Not supported** |
+| B8c shrinking stairs | **Not supported** |
+| M12a strength checklist | **Not supported: unstable.** The year-by-year sign swings between about +0.18 and −0.12, pooling to about 0. A strong-looking year (2024–25) is not a reason to trust it. |
+| M12b checklist beats plain momentum | **Not supported** |
+
+## What this means for trading (interpretation)
+- **Measured-move targets:** on gold 15m, a measured-move target is no more likely to be reached than any other point at the same distance, and price doesn't turn there more than at nearby levels. Use it, if at all, only as a rough "how far could this go" guide, not as a magnet or a reversal level.
+- **Three pushes / wedges:** counting pushes adds no information about whether the trend breaks. A third push is not a reversal signal by itself (the book itself says it needs confluence, and we found no edge even before adding any).
+- **Strength checklist:** its link with the rest of the New York day depends on the year. In 2026, the first two hours of New York were more often *reversed* by the close (42% continuation). That fits the Batch 4c finding that daily extremes cluster in the NY session, so a strong NY open often prints the day's extreme rather than starting a run.
+- **Consistency with earlier batches:** this is batch 7 of 7 with no tradeable directional price-action rule after nulls.
+
+## Limitations
+- Event counts for M08b at the 1.0× level are small (36 / 92 per split), so it has low power.
+- The M12 features were chosen once, from the book's list. A different subset could do better in-sample, but would be overfitting.
+- The holdout years 2019 and 2021–23 are lower-price, lower-volatility regimes than 2024–26.
