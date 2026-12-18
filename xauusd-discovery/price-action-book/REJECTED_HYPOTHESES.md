@@ -40,6 +40,13 @@ Every entry was pre-registered, tested on discovery and validation data with fix
 | B8c | Shrinking stairs (smaller last push) make the reversal more likely | ch 14, 15 | Not supported | batch7 |
 | M12a | The ch 19 strength checklist at 2 hours into NY predicts the rest of the day | ch 19 | Not supported: unstable by year (+0.18 to −0.12), about 0 pooled | batch7 |
 | M12b | The checklist predicts better than plain momentum | ch 19 | Not supported | batch7 |
+| M04a | A 3rd consecutive climax brings a bigger correction than the 1st | ch 6, 21 | Not supported (−0.013 / +0.055 / +0.012) | batch8 |
+| M04b | Exhaustion after a 30+-bar leg | ch 18 | Not supported | batch8 |
+| M07 | A broken channel returns to its start | ch 1, 15, 21 | Not supported (+0.025 / +0.024 / −0.013) | batch8 |
+| M10a–b | Final-flag breakouts after a 10+-bar trend fail | ch 5–7, 15 | Not supported (depends on the year) | batch8 |
+| M17 | Small-pullback trend resumes after a 1.5× pullback | ch 18, 23 | Not supported (wrong sign in all splits; few events) | batch8 |
+| M20 | Last-hour drift with the daily trend | ch 18 | Not supported; below costs either way | batch8 |
+| Z7 | Breakout pullback to a broken 1H level resumes | ch 17, 18 | Not supported (slightly negative in all splits) | batch8 |
 
 ## Methodological lessons (now standard)
 1. **Check every test on synthetic random walks first.** Four of our first designs had built-in biases:
@@ -50,3 +57,4 @@ Every entry was pre-registered, tested on discovery and validation data with fix
 2. **Use a sign-flip null for timing questions**, so that volatility seasonality isn't mistaken for structure.
 3. **Fixed point costs swamp small stops** in low-price years. Use a minimum stop as a share of ADR.
 4. **A year that looks strong is not evidence.** M12a was Holm-significant in 2024–25 and reversed in 2026; individual years swung between +0.18 and −0.12. Always require the same sign across splits.
+5. **Check session-window code for day-boundary look-ahead.** The gold trading day starts at 23:00 UK, so "later in the same trading day" must be defined by time, not by hour of day (Batch 8 M17, caught on random walks).

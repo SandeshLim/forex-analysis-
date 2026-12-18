@@ -36,3 +36,39 @@ Descriptive:
 | Z7 | **Not supported** (wrong sign twice) |
 
 Because nothing passed, the holdout can't change any verdict. It is run for information only, mainly to see whether M07's small positive lean persists.
+
+## Holdout, information only: 2019, 2021, 2022, 2023 pooled
+| Test | Pooled | 90% CI | p | 2019 / 2021 / 2022 / 2023 |
+|---|---|---|---|---|
+| M04a | +0.012 | −0.026 to 0.052 | 0.62 | −0.002 / +0.064 / −0.001 / −0.004 |
+| M04b | −0.005 | −0.052 to 0.041 | 0.87 | −0.030 / +0.033 / −0.003 / −0.029 |
+| M07 | −0.013 (489) | −0.048 to 0.023 | 0.55 | 0.000 / −0.024 / +0.019 / −0.050 |
+| M10a | +0.027 | 0.002 to 0.053 | 0.07 | +0.055 / +0.043 / +0.040 / −0.036 |
+| M10b | +0.032 | 0.000 to 0.065 | 0.10 | +0.063 / +0.056 / +0.043 / −0.040 |
+| M17 | −0.029 (87) | −0.116 to 0.058 | 0.62 | −0.045 / −0.100 / +0.065 / −0.045 |
+| M20 (ATR) | −0.046 | −0.090 to 0.001 | 0.10 | −0.019 / −0.136 / −0.037 / +0.008 |
+| Z7 | −0.017 | −0.039 to 0.005 | 0.20 | −0.051 / −0.017 / +0.005 / 0.000 |
+
+Notes on the holdout:
+- M07's small positive lean in 2024–26 disappears (−0.013). 45% of broken channels reached their start within 2 days.
+- M10a, the final flag, is positive in 2019–22 but negative in 2023–25. It is a regime-dependent effect, not a rule.
+- M20 averages −0.06 points: no last-hour drift worth anything.
+
+## Final verdicts: all **not supported**
+| Test | Book claim | Discovery / validation / holdout |
+|---|---|---|
+| M04a | A 3rd consecutive climax brings a bigger correction | −0.013 / +0.055 / +0.012 |
+| M04b | Exhaustion after 30+ trend bars | −0.028 / +0.018 / −0.005 |
+| M07 | A broken channel returns to its start | +0.025 / +0.024 / −0.013 |
+| M10a | Final-flag breakouts fail | +0.025 / −0.024 / +0.027 |
+| M10b | Final flags fail more than ordinary tight-range breakouts | −0.015 / −0.032 / +0.032 |
+| M17 | After a 1.5× pullback, a small-pullback trend resumes | −0.056 / −0.111 / −0.029 |
+| M20 | Last-hour drift with the daily trend | −0.126 / +0.066 / −0.046 ATR |
+| Z7 | Broken 1H swing levels hold on the pullback | −0.030 / −0.022 / −0.017 |
+
+## What this means (interpretation)
+- **Climaxes:** counting the 1st, 2nd and 3rd climax, or the length of the leg, tells you nothing about the size of the correction on gold 15m.
+- **Channel start:** a broken channel goes back to its start about as often as it goes the same distance the other way. "Target the start of the channel" is a reasonable place for a target, but not a better-than-chance one.
+- **Final flags:** sometimes they fail and sometimes they don't, depending on the year. That isn't a rule you can trade.
+- **Breakout pullbacks (Z7):** on gold, a broken 1H swing level was slightly *less* likely than chance to hold on the retest, in all three splits (not significant). This agrees with Batch 2 (Z8): retests of broken structure are not a reliable entry by themselves.
+- **Last hour (M20):** no drift. The daily close is not a time to position with the trend.
