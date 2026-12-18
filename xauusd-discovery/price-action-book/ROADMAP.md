@@ -10,9 +10,9 @@
 | 5 | Synthesis | Master knowledge base; candidate setups ranked by **testability and expected usefulness** (not by the author's confidence); map of links to our earlier research | done (17 Dec): SYNTHESIS.md |
 | 6 | Turn the top candidates into objective rules, pre-registered before testing | tests/*_protocol.md | in progress: Batch 1 protocol frozen 17 Dec (tests/batch1_zone_entry_protocol.md) |
 | 7 | Backtests on OANDA:XAUUSD | tests/*_report.md; rejected-hypothesis catalogue | **Done 18 Dec: Batches 1–8, about 50 hypotheses.** Nothing directional and tradeable survived: zones, levels, trend claims, London side-holding, follow-through days, first-bar breakouts, signal bars, measured moves, three pushes, the strength checklist, climaxes, channel start, final flags, small-pullback sessions, last-hour drift and breakout pullbacks. One formal pass (B6 shaved-close bar) is too small to trade. Usable outputs: the hour map of daily extremes, entry-mechanics rules from Batch 1, and descriptive regularities (e.g. the 2026 NY-open reversal tendency). **Not tested:** M22 (can't be told from noise), Z10 (too rare), M13 counter-intuitive claims, T121 news delay. **next:** Phase 8 onward (deliverables) |
-| 8 | Combine with our levels, testing each added condition one at a time | tests/combo_*.md | pending |
+| 8 | Combine with our levels, testing each added condition one at a time | tests/combo_*.md | **skipped:** no single component survived testing, so there is nothing to combine without data-mining. Revisit with the forward log |
 | 9 | Visual encyclopaedia: annotated TradingView examples of success, failure and ambiguous cases, each marked with the earliest point it was recognisable | encyclopaedia/ | pending |
-| 10 | Prediction framework, entry and risk playbook, daily and weekly checklists | framework/ | pending |
+| 10 | Prediction framework, entry and risk playbook, daily and weekly checklists | framework/ | **first version done 18 Dec:** framework/PLAYBOOK.md (what can and can't be predicted, weekly and session plans, tested entry/risk rules, rejected list, forward-log spec) and framework/CHECKLISTS.md. Built only on tested or measured findings |
 | 11 | Education programme with Bar Replay exercises | practice/ | pending |
 
 **Phase 7 data (known limits):**
