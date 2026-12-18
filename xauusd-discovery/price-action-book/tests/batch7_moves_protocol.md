@@ -73,4 +73,7 @@ The same code runs on synthetic bars that keep each real bar's time and range bu
 These are probability tests, not trading results; costs are not applied. Tick volume is not used. A pass would mean the pattern carries some information, not that it is tradeable.
 
 ## Amendments
-(none yet)
+- **A1 (18 Dec 2026, 11:40 UK, before real data). Random-walk check: no change to the tests.**
+  - Locally: 150 synthetic years with session-shaped volatility. In the browser: 60 runs that keep the real 2022, 2024, 2025 and 2026 bar times and ranges.
+  - Every statistic averaged within ±0.012 of zero. B8a and B8b lean about −0.007 (z about −2 in the browser runs, −0.6 in the 150-seed local run). M12a leans about +0.01 (z 1–2).
+  - These are far smaller than one split's sampling error (about ±0.03–0.10), so nothing is corrected. A real result within ±0.02 of zero will be read as no evidence either way.
