@@ -1,7 +1,7 @@
 # Batch 1 report: zone-entry refinements (Z1–Z5, Z9)
 
 **Protocol:** `batch1_zone_entry_protocol.md` (with amendments A1, A2). **Code:** `batch1_zone_entry_code.js`.
-**Status:** discovery done (17 Dec 2026). Validation and holdout still to run. **No verdicts yet.** Discovery is already-seen data, so nothing below changes a live rule on its own.
+**Status:** discovery done (17 Dec 2026); **validation done and verdicts written (18 Dec 2026)**; the holdout has not been opened.
 
 ---
 
@@ -162,5 +162,109 @@ No combination exceeds +0.08 R per trade before allowing for multiple testing.
 
 ---
 
-## Part 2: Validation (6 Bar Replay windows, 2023–24): pending
+## Part 2: Validation (6 Bar Replay windows, 2023–24): run 18 Dec 2026, 07:30–07:50 UK
+
+**Data:**
+- Six replay windows, each with its replay point on the Friday 20:50 UTC that falls 18 days after the listed start Monday (amendment A1).
+- **1m coverage per window:**
+
+  | Window | 1m coverage |
+  |---|---|
+  | V1 | 26 Mar – 21 Apr 2023 |
+  | V2 | 2 Jul – 21 Jul 2023 |
+  | V3 | 29 Oct – 17 Nov 2023 |
+  | V4 | 3 Dec – 29 Dec 2023 |
+  | V5 | 11 Feb – 1 Mar 2024 |
+  | V6 | 4 Aug – 23 Aug 2024 |
+
+- Each window also loaded about 21k 15m bars, 21–25k 1H bars and 20–21k 4H bars of context.
+- One 1H load stalled at 908 bars (V5). It was reloaded to 24,651 bars before the run.
+- The chart was restored afterwards: replay off, live 1m, autoscale off, studies unchanged.
+
+**Run:** the same code and parameters as discovery, with no changes. The Z5 cut points were the frozen discovery values. There were 190 G1 baseline signals (V1 36, V2 33, V3 26, V4 21, V5 33, V6 41), and 151 of them had the E1 (1m-confirmation) entry.
+
+**Context:**
+- In 2023–24 gold's median ADR was **29 points** (vs 104 in the 2026 discovery), and the median risk was **1.9 points** (vs 7.0).
+- The pre-registered costs (0.6/0.8 points) are therefore about 30% of a typical risk in validation, against about 9% in discovery.
+- **Results under the protocol's costs are the official ones.** Gross and ADR-scaled costs are shown below as exploratory context only.
+
+### 2.1 Baseline and benchmarks
+| Group (E2/S1/X1 unless stated) | n | Win % | Expectancy (R, protocol costs) | Gross (no costs) | Costs scaled to ADR (exploratory) |
+|---|---|---|---|---|---|
+| **G1** | 190 | 33.7 | **−0.286** | +0.023 | −0.095 |
+| G1 with the E1 entry (the current live rule) | 151 | — | **−0.220** | — | — |
+| Control bands (BM-a) | 422 | 32.2 | −0.344 | −0.064 | −0.172 |
+| Random trend entries (BM-b) | 1,900 | — | −0.401 | — | — |
+| G2: counter-trend primary | 149 | — | −0.403 | — | — |
+| G3: secondary | 157 | — | −0.368 | — | — |
+
+- **G1 by window:** V1 −0.28, V2 −0.38, V3 −0.01, V4 +0.06, V5 −0.37, V6 −0.49.
+- **G1 by session:** Asia −0.25, London −0.28, NY −0.31. **NY's lead in discovery did not repeat.**
+- **G1 by side:** buys −0.21, sells −0.40.
+- **Touch reactions (≥ 20% ADR):** G1 43.2% vs control bands 41.5%, the same pattern as discovery.
+
+### 2.2 The 13 pre-registered comparisons
+Day-block bootstrap, 10,000 resamples. Holm correction at family α = 0.10.
+
+| # | Comparison | n | Variant | Reference | Difference | 90% CI | p | Holm |
+|---|---|---|---|---|---|---|---|---|
+| 1 | G1 vs control bands | 190 / 422 | −0.286 | −0.344 | +0.058 | −0.110 to +0.226 | 0.56 | – |
+| 2 | G1 vs random trend entries | 190 / 1,900 | −0.286 | −0.401 | +0.115 | +0.005 to +0.229 | 0.09 | – |
+| 3 | E2 vs E1 (Z3) | 151 | −0.154 | −0.220 | +0.066 | −0.006 to +0.139 | 0.13 | – |
+| 4 | E3 vs E1 | 151 | −0.095 | −0.220 | +0.125 | −0.037 to +0.273 | 0.21 | – |
+| 5 | E4 vs E1 (Z1) | 97 | −0.105 | −0.061 | −0.044 | −0.131 to +0.043 | 0.41 | – |
+| 6 | S3 vs S1 | 151 | −0.237 | −0.220 | −0.018 | −0.054 to +0.016 | 0.43 | – |
+| 7 | S4 vs S1 | 151 | −0.066 | −0.220 | +0.154 | +0.037 to +0.270 | 0.027 | – |
+| 8 | **S2 vs S1** (Z2) | 151 | **−0.598** | −0.220 | **−0.378** | −0.531 to −0.230 | <0.001 | **pass** |
+| 9 | X2 vs X1 | 151 | −0.237 | −0.220 | −0.017 | −0.073 to +0.044 | 0.62 | – |
+| 10 | X3 vs X1 | 151 | −0.263 | −0.220 | −0.043 | −0.119 to +0.031 | 0.34 | – |
+| 11 | X4 vs X1 (Z9) | 151 | −0.127 | −0.220 | +0.093 | −0.089 to +0.301 | 0.44 | – |
+| 12 | Second vs first sweep (Z4a) | 60 / 190 | −0.366 | −0.286 | −0.080 | −0.336 to +0.185 | 0.60 | – |
+| 13 | Fast vs slow approach (A1 tercile), reaction rate (Z5) | 145 / 101 | 45.5% | 41.6% | +3.9 pts | −6.9 to +14.8 | 0.55 | – |
+
+- Comparisons 1–2 use E2/S1/X1, so they're consistent with discovery and with BM-b, which only exists for E2.
+- Comparisons 3–11 hold everything else at the protocol baseline E1/S1/X1.
+- **Secondary E2-based versions** (exploratory):
+
+  | Variant | Expectancy |
+  |---|---|
+  | E2/S1/X2 | −0.312 |
+  | E2/S1/X3 | −0.314 |
+  | E2/S1/X4 | −0.254 |
+  | E2/S4/X1 | −0.146 |
+  | E4/S1/X1 (all fills) | −0.161 |
+  | E3, all early entries | −0.321 (n 239) |
+
+- **Second sweep after the first trade was stopped (Z4b):** n 53, −0.452.
+- **Z5 by A2 tercile (validation):**
+
+  | Tercile | Reaction rate |
+  |---|---|
+  | Slow | 57.1% |
+  | Middle | 34.5% |
+  | Fast | 40.7% |
+
+  Slow-approach zones again reacted most, but fast ones were not the worst, so the pattern is not monotonic.
+
+### 2.3 Verdicts (criteria: same sign in discovery and validation; Holm-adjusted significance in validation; the variant's own validation expectancy > 0; n ≥ 30; holdout same sign)
+
+| Question | Verdict | Why |
+|---|---|---|
+| **The baseline signal itself** (zone + trend + sweep-and-reclaim) | **Not supported as profitable** | Validation expectancy is −0.29 R (−0.22 R with the live E1 entry) after costs; gross it's only +0.02 R. It still does better than random trend entries (+0.115, unadjusted CI above 0) and control bands (+0.058, not significant), but **the zone method has no demonstrated edge out of sample**. |
+| Z1: entry timing (E4 stop entry, E3 early entry) | **Not supported** | E4 was worse in discovery but not different in validation. E3 lost in both on its full signal set. |
+| Z3: 1m confirmation (E1 vs E2) | **Not supported (suggestive against E1)** | E2 beat E1 in both splits (+0.29 on 26 trades; +0.07 on 151, p = 0.13). The extra 1m step hasn't been shown to help. |
+| Z2: stops | **S2 (1m swing stop) rejected; it's worse.** S3 no different. **S4 suggestive** | S2 is much worse (−0.38 R, passes Holm; same sign in discovery). S4 (fixed 0.15 ADR) beat S1 in both splits (+0.04, +0.15, p = 0.027) but fails Holm, and its own expectancy is negative. Part of S4's gain is likely **cost dilution** (a wider stop makes the fixed cost a smaller share of R). |
+| Z9: exits | **Not supported** | X3 (half at 1R + breakeven) was worse in both splits (significant in discovery only). X2 and X4 no different. |
+| Z4: second sweep | **Not supported (the opposite tendency)** | Worse than the first sweep in both splits (−0.13, −0.08). The book's "second signals are better" isn't seen on gold zones. |
+| Z5: fast approach → more reversals | **Not supported** | Discovery showed the opposite (fast was worse). Validation showed fast slightly better. Inconsistent. |
+
+**Holdout:** not opened yet. No variant passed validation, so there's nothing to confirm for Z1–Z5 and Z9. A holdout run would still be informative for one question: **does the baseline zone signal have any edge at all?** We will run it only if the user asks, with the same code and costs, and report it once.
+
+### 2.4 What this means for live use
+1. **Treat the zones as a map, not an edge.** Over 662 out-of-sample and in-sample signals, the sweep-and-reclaim rule broke even in 2026 (+0.03 R) and lost in 2023–24 (−0.29 R under the pre-registered costs; −0.10 R even with costs scaled down to the lower prices then). Its advantage over random levels is small and not significant out of sample.
+2. **Don't use a stop at the 1m higher low or lower high (S2).** It was clearly worse.
+3. **The 1m confirmation step hasn't earned its place.** Entering at the 15m close did as well or better in both splits. That isn't a "supported" change, but there's no evidence for keeping the extra step either.
+4. **Don't take half at 1R and move to breakeven**, and **don't treat a second sweep as a better setup.**
+5. **Costs dominate small stops.** With gold's 2023–24 ranges, a 2-point stop against a 0.6-point cost can't work. Any future rule should set the minimum stop as a share of ADR, and costs should be measured from the user's actual broker spreads. This becomes a new protocol item, not an amendment, because it was found after seeing results.
+6. **No live rule changes** under the protocol's policy (no "supported" improvement). The S2 rejection doesn't affect the live rule, which already uses S1.
 ## Part 3: Holdout (6 windows, 2019–21): pending, opened only after the validation verdicts are committed
