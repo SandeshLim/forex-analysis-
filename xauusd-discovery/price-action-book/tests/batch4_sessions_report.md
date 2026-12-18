@@ -1,7 +1,7 @@
 # Batch 4 report: session structure (M14, M15, M16)
 
 **Protocol:** `batch4_sessions_protocol.md` (amendment A1). **Code:** `batch4_sessions_code.js`.
-**Status:** discovery done (18 Dec 2026, about 09:55 UK). Validation (2024, 2025 replay) and the holdout (2019, 2021 replay) are pending.
+**Status:** discovery done; **validation done and verdicts committed before the holdout** (18 Dec 2026, about 10:00 UK); the holdout follows.
 
 ## Part 1: Discovery (live 15m, 3 Feb – 16 Dec 2026; already-seen data)
 - 639 sessions (213 each of Asia, London and NY) with complete bars and a full 14-session history.
@@ -45,5 +45,24 @@
 - **NY shows no early-extreme effect.**
 - **Opening-range size tells you nothing** about the rest of the session beyond the mechanical effect.
 
-## Part 2: Validation: pending (needs Bar Replay 15m loads for 2024 and 2025)
+## Part 2: Validation (Bar Replay 15m: 31 Jan – 27 Dec 2024 and 2 Feb – 26 Dec 2025)
+- **Loads:** 21,534 and 21,353 bars of 15m. Each load's first 30 days were skipped so the averages were complete.
+- 1,272 sessions (424 each of Asia, London and NY).
+- The chart was restored afterwards (5m, autoscale off, replay off, studies unchanged).
+
+| # | Test | Validation result | p | Holm |
+|---|---|---|---|---|
+| 1 | **M15 Asia** (an extreme in the first hour) | **36.1%** vs null 49.5%, excess **−0.134** (−0.170 to −0.097) | <0.001 | **pass** |
+| 2 | **M15 London** | **77.4%** vs null 64.4%, excess **+0.130** (+0.096 to +0.162) | <0.001 | **pass** |
+| 3 | M15 NY | 64.9% vs 64.8%, +0.001 | 0.98 | – |
+| 4 | M14a: ρ(OR ratio, rest-range excess) | −0.057 (−0.105 to −0.008) | 0.059 | – |
+| 5 | M14b: small − large OR, trend excess | +0.017 (−0.015 to +0.048) | 0.39 | – |
+| 6 | M16: strong London + lull | n = 7, excess −0.10 | 0.50 | – |
+
+**Validation verdicts (before the holdout):**
+- **M15 London and M15 Asia pass**: same sign as discovery, Holm-significant. London puts in its high or low in the first hour far more often than shuffled bars do (77% vs 64%). Asia does so far *less* often (36% vs 50%). In both years the effect is larger than in 2026.
+- **M15 NY: no effect** (65% vs 65%).
+- **M14a and M14b are not supported.** There's a slight negative ρ (smaller opening ranges are followed by somewhat more extra range than the shuffle predicts), but it isn't significant after correction, and M14b is flat.
+- **M16 can't be tested** under its definition (7 events in two years).
+- These are "supported" only if the holdout has the same sign.
 ## Part 3: Holdout: pending (2019 and 2021)
