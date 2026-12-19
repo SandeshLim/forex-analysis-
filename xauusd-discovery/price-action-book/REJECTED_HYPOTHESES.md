@@ -1,4 +1,4 @@
-# Catalogue of tested hypotheses (OANDA:XAUUSD), as of 18 Dec 2026
+# Catalogue of tested hypotheses (OANDA:XAUUSD), as of 19 Dec 2026
 
 Every entry was pre-registered, tested on discovery and validation data with fixed rules, and compared with a random-walk or shuffle/sign-flip null (or with benchmarks and costs). Full numbers are in `tests/*_report.md`.
 
@@ -49,6 +49,16 @@ Every entry was pre-registered, tested on discovery and validation data with fix
 | Z7 | Breakout pullback to a broken 1H level resumes | ch 17, 18 | Not supported (slightly negative in all splits) | batch8 |
 | P8 | Combined rule (zone signal + 0.15-ADR stop + NY + weekly prior) is profitable | Phase 8 | **Not supported** (+0.04 / +0.06 / −0.17 R). The improvement over the base is supported (+0.01 / +0.26 / +0.19 R) | phase8 |
 | P9 | A morning-information forecast ranks/sizes the NY session better than the recent average | Phase 9 | **Not supported** (ranking +0.17 in-sample / +0.08 / −0.00; level accuracy fails) | phase9 |
+| M06a | Join strong momentum after 3 non-climactic with-trend bars | ch 6, 11, 16 | Not supported (−0.135 / +0.083 / −0.072) | batch9 |
+| M06c | Enter at the close of a big spike bar | ch 6, 18 | Not supported (+0.079 / +0.021 / −0.033) | batch9 |
+| M13a | Strong signal bars do worse than weak ones in strong trends | BB+, T109 | Not supported (sign depends on the period) | batch9 |
+| M13b | The biggest bar of a trend day is counter-trend | T110 | Not supported (+0.085 / +0.049 / −0.026 vs null) | batch9 |
+| M13c | Quiet starts lead to big trend sessions | BB | Not supported (wrong sign in every period) | batch9 |
+| M22 | A small late range expands before the close | T118 | Not supported: mechanical, random paths do the same | batch9 |
+| LC | Late-session counter-move (11–12 Pacific) | R, T116 | Not supported | batch9 |
+| B5 | Micro equal highs/lows inside a spike → continuation | KK | Not supported (reversed in the holdout) | batch9 |
+| Z10 | Fade a strong trend only after a trend-line break and a strong reversal bar | ch 17 | Not supported (−0.063 / +0.004 / −0.063) | batch9 |
+| T121 | Wait 1–2 bars after a report instead of entering on the release bar | ch 21, p. 386 | Not supported (no difference) | batch9 |
 
 ## Methodological lessons (now standard)
 1. **Check every test on synthetic random walks first.** Four of our first designs had built-in biases:

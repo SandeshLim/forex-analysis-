@@ -27,3 +27,5 @@
 - **Consequence:** lower-timeframe tests (1m, 5m) will have small samples. The book's 5-minute setups are best tested on 15m and 1H with the longer history, with any 5m test reported as short-sample.
 
 **Phase 9 (19 Dec): NY session size forecast.** Not supported: it ranked days better in 2024–25 but not in 2023, and the level was miscalibrated. Descriptive keepers: NY ≈ 0.54–0.72 ADR; ≥ 0.3 ADR on 90–96% of days; Monday smallest, Friday biggest. `tests/phase9_range_report.md`.
+
+**Batch 9 (19 Dec): every remaining testable claim** (M06a, M06c, M13a–c, M22, the late counter-move, B5, Z10, T121). All 10 not supported. **The book is fully tested.** Final summary: `CONCLUSIONS.md`.

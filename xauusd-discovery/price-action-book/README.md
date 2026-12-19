@@ -1,5 +1,7 @@
 # Price-action book project (Al Brooks, *Trading Price Action: Trends*, Wiley 2012)
 
+> **Final conclusions (19 Dec 2026): see `CONCLUSIONS.md`.** Every testable claim has been tested on OANDA:XAUUSD.
+
 **Goal:** turn the book into measurable, tested knowledge for OANDA:XAUUSD, and record what fails as clearly as what works.
 
 **Rules for this folder**

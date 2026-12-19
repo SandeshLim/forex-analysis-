@@ -37,3 +37,33 @@ Protocol: `batch9_final_protocol.md` (pre-registered; amendment A1 = random chec
 **Descriptive notes:**
 - After a US 8:30 ET release, waiting one bar made no difference (excess −0.004 both ways in 2024–25). The first move after a release is a coin flip whether you enter on the bar or after it.
 - A tiny 15:00–16:00 range breaks out in the next hour about 90% of the time, but random paths do the same. That's mechanics, not a signal.
+
+## Holdout: 2019, 2021, 2022, 2023 pooled (opened once)
+| Test | Book expects | Holdout (n) | 90% CI or null | p |
+|---|---|---|---|---|
+| M06a join momentum | > 0 | **−0.072** (188) | −0.132 to −0.013 | 0.05 |
+| M06c spike-bar close | > 0 | −0.033 (492) | −0.069 to 0.002 | 0.13 |
+| M13a strong vs weak signal bar | < 0 | −0.043 (2,794; strong −0.023 vs weak +0.020) | −0.074 to −0.011 | 0.03 |
+| B5 micro equal lows/highs | > 0 | −0.024 (437) | −0.064 to 0.015 | 0.32 |
+| Z10 fade after break + reversal bar | > 0 | **−0.063** (327) | −0.109 to −0.017 | 0.02 |
+| T121 wait after release | > 0 | +0.009 (233; immediate −0.043, wait −0.034) | −0.056 to 0.071 | 0.83 |
+| M13b biggest bar counter-trend | > 0 | −0.026 (298 days; 21% vs 24%) | null 0.237 | 0.29 |
+| M13c quiet start → trend | > 0 | −0.028 | null −0.067 | 0.45 |
+| M22 small late range expands | > 0 | +0.041 (95% vs 91%) | null 0.906 | 0.06 |
+| LC late counter-move | > 0 | −0.037 (46% vs 50%) | null 0.500 | 0.16 |
+
+## Final verdicts: all ten **not supported**
+| Test | 2026 / 2024–25 / 2019–23 | Verdict |
+|---|---|---|
+| M06a | −0.135 / +0.083 / −0.072 | Not supported. Late momentum entries did *worse* than chance in two of three periods |
+| M06c | +0.079 / +0.021 / −0.033 | Not supported. It reversed in the holdout |
+| M13a | +0.105 / −0.020 / −0.043 | Not supported. The direction depends on the period |
+| B5 | +0.059 / +0.053 / −0.024 | Not supported. It reversed in the holdout |
+| Z10 | −0.063 / +0.004 / −0.063 | Not supported. The book's "safe" counter-trend fade lost against chance in two periods |
+| T121 | −0.018 / 0.000 / +0.009 | Not supported. Waiting a bar after a release changes nothing |
+| M13b | +0.085 / +0.049 / −0.026 | Not supported. It reversed in the holdout |
+| M13c | −0.019 / −0.045 / −0.028 | Not supported. Wrong sign in every period |
+| M22 | −0.055 / −0.006 / +0.041 | Not supported. Expansion after a tiny range is mechanical (random paths do it too) |
+| LC | +0.003 / +0.022 / −0.037 | Not supported |
+
+With this batch, every claim in `SYNTHESIS.md` that can be tested from price data has now been tested.
