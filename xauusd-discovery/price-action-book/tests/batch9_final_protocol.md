@@ -51,4 +51,7 @@ Run every test on sign-flip copies of the discovery bars. The excess tests shoul
 - Never used: any buy, sell or close function.
 
 ## Amendments
-(none yet)
+- **A1 (19 Dec 2026, 09:20 UK, before real data). Random check: no change to the tests.**
+  - **Excess tests:** 10 synthetic years each. Means: M06a +0.008, M06c −0.006, M13a −0.006, B5 +0.019, Z10 +0.004, T121 −0.020. All are within the sampling noise (one-year spread about ±0.05; T121 has only about 64 events a year).
+  - **Frequency tests:** 36 synthetic years, real vs 40 sign-flips each. Mean differences: M13b −0.001, M13c +0.005, M22 +0.020 (se 0.014), LC +0.012 (se 0.007). No correction.
+  - M22 and LC lean slightly positive, so a real difference within ±0.03 is read as no evidence for those two.
