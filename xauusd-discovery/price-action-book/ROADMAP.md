@@ -25,3 +25,5 @@
 - 30m, daily, weekly and monthly are expected to reach further back. To be checked.
 - Bar Replay goes back to 2006 but cannot be exported in bulk.
 - **Consequence:** lower-timeframe tests (1m, 5m) will have small samples. The book's 5-minute setups are best tested on 15m and 1H with the longer history, with any 5m test reported as short-sample.
+
+**Phase 9 (19 Dec): NY session size forecast.** Not supported: it ranked days better in 2024–25 but not in 2023, and the level was miscalibrated. Descriptive keepers: NY ≈ 0.54–0.72 ADR; ≥ 0.3 ADR on 90–96% of days; Monday smallest, Friday biggest. `tests/phase9_range_report.md`.

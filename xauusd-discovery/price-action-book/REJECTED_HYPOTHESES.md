@@ -48,6 +48,7 @@ Every entry was pre-registered, tested on discovery and validation data with fix
 | M20 | Last-hour drift with the daily trend | ch 18 | Not supported; below costs either way | batch8 |
 | Z7 | Breakout pullback to a broken 1H level resumes | ch 17, 18 | Not supported (slightly negative in all splits) | batch8 |
 | P8 | Combined rule (zone signal + 0.15-ADR stop + NY + weekly prior) is profitable | Phase 8 | **Not supported** (+0.04 / +0.06 / −0.17 R). The improvement over the base is supported (+0.01 / +0.26 / +0.19 R) | phase8 |
+| P9 | A morning-information forecast ranks/sizes the NY session better than the recent average | Phase 9 | **Not supported** (ranking +0.17 in-sample / +0.08 / −0.00; level accuracy fails) | phase9 |
 
 ## Methodological lessons (now standard)
 1. **Check every test on synthetic random walks first.** Four of our first designs had built-in biases:
@@ -59,3 +60,4 @@ Every entry was pre-registered, tested on discovery and validation data with fix
 3. **Fixed point costs swamp small stops** in low-price years. Use a minimum stop as a share of ADR.
 4. **A year that looks strong is not evidence.** M12a was Holm-significant in 2024–25 and reversed in 2026; individual years swung between +0.18 and −0.12. Always require the same sign across splits.
 5. **Check session-window code for day-boundary look-ahead.** The gold trading day starts at 23:00 UK, so "later in the same trading day" must be defined by time, not by hour of day (Batch 8 M17, caught on random walks).
+6. **Don't divide the target and the predictors by the same noisy quantity.** Phase 9's ratio version "forecast" pure noise through ADR's wobble; the random-walk check caught it.

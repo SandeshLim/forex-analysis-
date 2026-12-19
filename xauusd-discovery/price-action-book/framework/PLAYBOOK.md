@@ -20,6 +20,7 @@ Each rule carries a tag:
 | **Which side of last week gets taken.** A week closing in its top quarter took PWH the next week 88% of the time (26 years of daily data); a bottom-quarter close took PWL 80–85%. Usually only one side is taken (the other side the same week: 4–15%). About half of the breaks happen on Monday | [DESCRIPTIVE] `../../prev_week_high_low_study_2026-12-12.md`, `../../pwhl_phase2_report.md` | Whether that touch is tradeable. The target is usually only about 0.25 ADR from the week open |
 | **That London sets its own session extreme early** (72–77% within its first hour). This is because London's biggest candles come first, not because of a reversal tendency | [DESCRIPTIVE] batch 4c | Whether London's early extreme holds for the day (usually it doesn't) |
 | **How far is "normal".** Plan targets and stops in ADR fractions. Fixed points mislead across price regimes | [TESTED] batch 1 (costs swamp small stops) | — |
+| **How big NY usually is.** The NY session averaged 0.54 × ADR in 2026 (0.65 in 2024–25). It covered ≥ 0.3 ADR (what a 2R target needs) on 90–96% of days. **Monday's NY is the smallest and Friday's the biggest** in every period. The best size forecast is simply "about as big as the last 20 NY sessions" | [DESCRIPTIVE] `../tests/phase9_range_report.md` | A sharper size forecast: the morning-information model failed out of sample |
 
 ---
 
