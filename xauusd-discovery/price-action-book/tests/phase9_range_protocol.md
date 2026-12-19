@@ -57,4 +57,13 @@ On synthetic hourly bars with the same times and **shuffled** daily volatility (
 Loading 1H history means switching the chart to 1H and asking for older bars. Before: record the resolution, autoscale and replay state. Afterwards: restore them. No drawings, scripts or settings are changed.
 
 ## Amendments
-(none yet)
+- **A1 (19 Dec 2026, 08:40 UK, before any real result). Shared-denominator bias found on random walks and fixed.**
+  - **Problem:** with every quantity divided by ADR14, the forecast beat the benchmark on pure noise in 6 of 6 runs (Spearman +0.07, mean squared error −0.005). ADR's own random wobble moved every ratio together, so F1 was partly forecasting ADR noise.
+  - **Fix, in the same spirit:**
+    - **Target:** y = ln(NY range in points).
+    - **Predictors:** ln Asia range, ln London range, ln yesterday's range, ln yesterday's NY range, **ln ADR14**, distance to last week's high/low in ADR (capped at 2), and day-of-week dummies.
+    - **B1:** the mean of y over the previous 20 trading days.
+    - **P1:** Spearman(F1, y) **minus** Spearman(B1, y), i.e. does F1 rank days better than the benchmark does. Bootstrap over days.
+    - **P2:** unchanged (mean squared error difference).
+    - **Descriptive thirds:** still report actual NY range / ADR.
+  - **Re-check on 8 noise runs:** P1 +0.009 (run-to-run sd 0.041), P2 −0.0012. Both are about zero.
