@@ -7,7 +7,7 @@
 - **Tested every hypothesis that can be measured from price data:** **about 60 separate tests** across 9 book batches, plus 2 extra phases (combining the pieces, and forecasting session size).
 - **Applied the same safeguards every time:**
   1. **Rules written down and committed before looking at results.** Nothing was tuned afterwards.
-  2. **A check on random price data first.** That check caught **five** design flaws that would have produced false "edges", and all were fixed before real data was used.
+  2. **A check on random price data first.** That check caught **six** design flaws that would have produced false "edges", and all were fixed before real data was used.
   3. **Comparison with what random movement gives from the same point.** Not "did it win 60%?" but "did it win more than chance?"
   4. **Three separate periods:**
      - 2026 (discovery);
@@ -21,12 +21,10 @@
 > **None of the book's directional claims gives a reliable edge on gold.** Across about 60 tests, the book's predictions came true about as often as random movement would make them come true. Several looked convincing in one period and reversed in another.
 
 - **Only one claim passed the full test:** a trend bar that closes on its extreme, in a strong trend, is followed by continuation. But it was only about 1 percentage point better than chance outside 2024–25, which is far too small to beat the spread.
-- **Five claims were *worse* than chance** in two or more periods:
-  - joining late momentum;
-  - fading a trend after a trend-line break and a reversal bar;
-  - breakout pullbacks to broken levels;
-  - second sweeps of a zone;
-  - stop entries beyond the signal bar.
+- **Several came out *worse*, not just neutral:**
+  - joining late momentum, and fading a trend after a trend-line break and a reversal bar, both did worse than chance in two of three periods;
+  - breakout pullbacks to broken levels were slightly below chance in all three;
+  - stop entries beyond the signal bar, tight 1m stops and second sweeps did worse than the simpler alternative in every period.
 - **What *is* predictable on gold** is timing and size, not direction (section 4).
 
 ## 3. Every tested claim, by theme
