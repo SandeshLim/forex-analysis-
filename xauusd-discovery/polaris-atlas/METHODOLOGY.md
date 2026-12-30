@@ -1,6 +1,12 @@
 # FE9 Polaris — Session Probability Atlas: research methodology (draft for approval)
 
-**Status:** proposed on 30 Dec 2026. No research has been run yet. Your brief asks for the method, settings, data check and open questions first.
+**Status:** methodology agreed on 30 Dec 2026. No research has been run yet.
+
+**Decisions (30 Dec):**
+- **Indicator:** FE9 Polaris Christmas Edition v2.1 defines the sessions and levels.
+- **Data loading:** this weekend (2–3 Jan 2027), while markets are closed.
+- **Raw observation dataset:** a private spreadsheet, not the public repo.
+- **Trade-test costs:** 0.6-point spread + 0.2-point slippage per round trip (0.8 + 0.2 in Asia).
 **Project folder:** `xauusd-discovery/polaris-atlas/`. It is separate from all earlier work and from your indicator, which won't be modified.
 
 ---
@@ -119,7 +125,7 @@ Indicator **FE9 Polaris Christmas Edition v2.1** on OANDA:XAUUSD:
   - favourable and adverse movement, and time to react.
 
 ## 9. If a pattern validates: trade test
-Defined entries, stops and targets, with OANDA's real spread plus slippage (your figures; section 11). Two things are reported separately: **the chance of reaching a level**, and **the expectancy of a trade**.
+Defined entries, stops and targets, with a 0.6-point spread + 0.2-point slippage (0.8 + 0.2 in Asia), as agreed on 30 Dec. Two things are reported separately: **the chance of reaching a level**, and **the expectancy of a trade**.
 
 ## 10. Visual deliverables
 - **Real TradingView screenshots, from Bar Replay,** of your layout with the Polaris boxes and levels, at four stages: before the event, the first reaction, confirmation or invalidation, and the final outcome.
@@ -132,7 +138,7 @@ Defined entries, stops and targets, with OANDA's real spread plus slippage (your
 | # | Deliverable | Form |
 |---|---|---|
 | 1 | Five-year quantitative report | Document (`REPORT.md`, plus a doc version if you want) |
-| 2 | Raw observation dataset with timestamps | **To be confirmed with you:** the repo is public, so I suggest a private spreadsheet, not the repo |
+| 2 | Raw observation dataset with timestamps | Private spreadsheet (agreed 30 Dec), not the public repo |
 | 3 | Session probability matrix | Sheet + summary table |
 | 4 | Compression / expansion report | Section + charts |
 | 5 | False-breakout and sweep catalogue | Section + chart library |
