@@ -1,6 +1,6 @@
 # Asia high / mid / low: how London and NY behave around them (OANDA:XAUUSD, 2026)
 
-**Status: discovery (2026 only), descriptive. 19 Dec – 30 Dec work log: requested by the user on 30 Dec after the 29 Dec review.**
+**Status: discovery (2026 only), descriptive. Requested by the user on 30 Dec 2026, after the 29 Dec review.**
 
 **Data:** live 15m bars, 1 Feb – 29 Dec 2026, **232 complete trading days**. UK time.
 
