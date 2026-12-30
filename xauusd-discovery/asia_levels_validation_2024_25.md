@@ -30,3 +30,19 @@
 - **The 2026 effect was most likely that year's strong one-way trend,** not a rule about Asia levels. This matches the Polaris Atlas discovery result on 2022–23 (29% against 32% for random paths).
 
 The holdout (2019, 2021, 2022, 2023) runs next, as the protocol requires. It can't revive the claim, but it's reported for completeness.
+
+## Holdout (2019, 2021, 2022, 2023), run after the verdict above was committed
+**Data:** 15m bars. 2019 and 2021 come from Bar Replay; 2022–23 are 15m candles built from the Atlas 1m replay data (same OANDA feed).
+
+| Test | Holdout | Random | p |
+|---|---|---|---|
+| V1: other extreme taken after acceptance | 30% (n 426) | 32% | 0.24 (one-sided) |
+| V2: back past AM after acceptance | 23% | 25% | 0.24 (one-sided) |
+| V3: NY reverses after a rejected sweep | 54% (n 305) | 50% | 0.21 (two-sided) |
+| V1, AH / AL separately | 33% / 27% | 32% / 32% | AL one-sided p 0.06 |
+
+**Holdout reading:**
+- The direction is the same as 2026 (slightly below random), but the size is about 2 points, not about 9.
+- Six years of data put the real effect, if there is one, at a few percentage points. That's too small to trade.
+
+**Final status: rejected as a trading rule.** The 2026 pattern was mainly that year's trend.
