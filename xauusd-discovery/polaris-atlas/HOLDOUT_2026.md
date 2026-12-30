@@ -16,5 +16,5 @@
 
 ## Reading
 - **H1 flipped sign in 2026.** The setup reversed *less* than at made-up levels.
-- **H2 was slightly positive in 2026, but made-up levels earned the same (+0.09R).** It came from 2026's trending market, not from the Polaris levels. Over all 2022–26 it averages about −0.06R per trade (306 trades).
+- **H2 was slightly positive in 2026, but made-up levels earned the same (+0.09R).** It came from 2026's trending market, not from the Polaris levels. Over all 2022–26 it averages about −0.08R per trade (306 trades).
 - **Confirmed: no predictive edge** from FE9 Polaris sessions or levels on OANDA:XAUUSD across 2022–2026.
