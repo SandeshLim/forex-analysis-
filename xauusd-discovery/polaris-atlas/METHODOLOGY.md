@@ -164,3 +164,11 @@ Defined entries, stops and targets, with a 0.6-point spread + 0.2-point slippage
 4. **Validation** (2024–25), then the **holdout** (2026).
 5. **Trade tests** for anything that survives.
 6. **Screenshots, atlas and guide.**
+
+## Log
+- **30 Dec 2026, 11:05 UK. The user asked to start today** instead of the weekend. The weekend task was cancelled.
+- **Bar Replay 1m test:** one load returned 20,332 bars, covering 2–23 Jan 2022 (exactly 3 weeks). 2022–23 needs about 36 loads.
+- **Random-data check of `atlas_code.js`:** on synthetic 1m random walks with session-shaped volatility, real vs sign-flipped tables should match.
+  - The first run (1 seed, 20 flips) flagged 2 of 64 numbers at |z| > 2.5, both the "rest of day reaches the opposite Asian extreme" measure.
+  - Re-run over 8 seeds × 12 flips: those measures averaged −0.3 and −1.5 points (se 1.0 and 1.5). No systematic bias.
+  - **The code passes. No change.**
